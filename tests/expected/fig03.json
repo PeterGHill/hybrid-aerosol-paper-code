@@ -1,0 +1,590 @@
+{
+  "title_panel_a": {
+    "value": "(a) Burjassot, Spain",
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "obs_min_Burjassot": {
+    "value": 0.039055000990629196,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "obs_max_Burjassot": {
+    "value": 0.07998599857091904,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "obs_mean_Burjassot": {
+    "value": 0.056924670934677124,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_COMPO_init30Mar": {
+    "value": 0.10303465081958818,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_COMPO_init29Mar": {
+    "value": 0.11730427550918464,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_COMPO_init28Mar": {
+    "value": 0.09549734158260013,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_COMPO_init27Mar": {
+    "value": 0.13694938641409446,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_COMPO_init26Mar": {
+    "value": 0.08995720520827648,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_COMPO-CYC_init30Mar": {
+    "value": 0.08908058432880049,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_COMPO-CYC_init29Mar": {
+    "value": 0.10128125167113253,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_COMPO-CYC_init28Mar": {
+    "value": 0.08531763488804955,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_COMPO-CYC_init27Mar": {
+    "value": 0.09889264164704557,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_COMPO-CYC_init26Mar": {
+    "value": 0.09477853370963281,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_HYBRID_init30Mar": {
+    "value": 0.09611171920785096,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_HYBRID_init29Mar": {
+    "value": 0.09246874716498255,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_HYBRID_init28Mar": {
+    "value": 0.0956142953065044,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_HYBRID_init27Mar": {
+    "value": 0.09910488644775788,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_HYBRID_init26Mar": {
+    "value": 0.09161898226151434,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_HYBRID-CYC_init30Mar": {
+    "value": 0.09161469992600248,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_HYBRID-CYC_init29Mar": {
+    "value": 0.09194226182146388,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_HYBRID-CYC_init28Mar": {
+    "value": 0.09236642333708282,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_HYBRID-CYC_init27Mar": {
+    "value": 0.09909932421719646,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_HYBRID-CYC_init26Mar": {
+    "value": 0.0913060363851467,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_CLIM_init30Mar": {
+    "value": 0.14015231179035126,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_CLIM_init29Mar": {
+    "value": 0.13762980707388356,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_CLIM_init28Mar": {
+    "value": 0.14075252819770567,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_CLIM_init27Mar": {
+    "value": 0.15233398735359702,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Burjassot_CLIM_init26Mar": {
+    "value": 0.13778539273284876,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "xlabel": {
+    "value": "Forecast initial date",
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "ylabel": {
+    "value": "Aerosol optical depth at 440 nm",
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "initial_dates": {
+    "value": "26/03, 27/03, 28/03, 29/03, 30/03",
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "title_panel_b": {
+    "value": "(b) Rome Tor Vergata, Italy",
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "obs_min_Rome_Tor_Vergata": {
+    "value": 0.7075549960136414,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "obs_max_Rome_Tor_Vergata": {
+    "value": 1.3663350343704224,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "obs_mean_Rome_Tor_Vergata": {
+    "value": 1.0083792209625244,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_COMPO_init30Mar": {
+    "value": 0.6209350437176144,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_COMPO_init29Mar": {
+    "value": 0.5085394107486153,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_COMPO_init28Mar": {
+    "value": 0.4064495003491278,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_COMPO_init27Mar": {
+    "value": 0.36430209049464973,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_COMPO_init26Mar": {
+    "value": 0.24772523389986476,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_COMPO-CYC_init30Mar": {
+    "value": 0.3955187737788544,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_COMPO-CYC_init29Mar": {
+    "value": 0.36658999874360026,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_COMPO-CYC_init28Mar": {
+    "value": 0.3560677422111614,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_COMPO-CYC_init27Mar": {
+    "value": 0.35071239666589854,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_COMPO-CYC_init26Mar": {
+    "value": 0.21260065233565648,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_HYBRID_init30Mar": {
+    "value": 0.47603810160681315,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_HYBRID_init29Mar": {
+    "value": 0.4166105185990551,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_HYBRID_init28Mar": {
+    "value": 0.3586844067626168,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_HYBRID_init27Mar": {
+    "value": 0.3428868111867415,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_HYBRID_init26Mar": {
+    "value": 0.22510118017684413,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_HYBRID-CYC_init30Mar": {
+    "value": 0.3772019238227629,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_HYBRID-CYC_init29Mar": {
+    "value": 0.3516423796576901,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_HYBRID-CYC_init28Mar": {
+    "value": 0.3418161072820844,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_HYBRID-CYC_init27Mar": {
+    "value": 0.33685703958621394,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_HYBRID-CYC_init26Mar": {
+    "value": 0.20833981345920308,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_CLIM_init30Mar": {
+    "value": 0.12880295952267012,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_CLIM_init29Mar": {
+    "value": 0.1266471761250024,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_CLIM_init28Mar": {
+    "value": 0.12401147233750456,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_CLIM_init27Mar": {
+    "value": 0.12300826036404594,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Rome_Tor_Vergata_CLIM_init26Mar": {
+    "value": 0.12393333994587202,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "title_panel_c": {
+    "value": "(c) Poprad-Ganovce, Slovakia",
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "obs_min_Poprad-Ganovce": {
+    "value": 0.3866429924964905,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "obs_max_Poprad-Ganovce": {
+    "value": 0.909555971622467,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "obs_mean_Poprad-Ganovce": {
+    "value": 0.6120609641075134,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_COMPO_init30Mar": {
+    "value": 0.3741136632390596,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_COMPO_init29Mar": {
+    "value": 0.35559996190693294,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_COMPO_init28Mar": {
+    "value": 0.23881189546491552,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_COMPO_init27Mar": {
+    "value": 0.17402799233924923,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_COMPO_init26Mar": {
+    "value": 0.17012807188290544,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_COMPO-CYC_init30Mar": {
+    "value": 0.16721841059639675,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_COMPO-CYC_init29Mar": {
+    "value": 0.1811947928343629,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_COMPO-CYC_init28Mar": {
+    "value": 0.17020155317899832,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_COMPO-CYC_init27Mar": {
+    "value": 0.1556729319737407,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_COMPO-CYC_init26Mar": {
+    "value": 0.16181863621283926,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_HYBRID_init30Mar": {
+    "value": 0.1931746280028487,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_HYBRID_init29Mar": {
+    "value": 0.20284824179430977,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_HYBRID_init28Mar": {
+    "value": 0.16395403534936454,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_HYBRID_init27Mar": {
+    "value": 0.14916394217596995,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_HYBRID_init26Mar": {
+    "value": 0.16052946591172476,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_HYBRID-CYC_init30Mar": {
+    "value": 0.14981419168565183,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_HYBRID-CYC_init29Mar": {
+    "value": 0.15970153387686778,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_HYBRID-CYC_init28Mar": {
+    "value": 0.15454513622291724,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_HYBRID-CYC_init27Mar": {
+    "value": 0.13921051511065363,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_HYBRID-CYC_init26Mar": {
+    "value": 0.15826269124487513,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_CLIM_init30Mar": {
+    "value": 0.08402265676092104,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_CLIM_init29Mar": {
+    "value": 0.08513805296896551,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_CLIM_init28Mar": {
+    "value": 0.08407476457972334,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_CLIM_init27Mar": {
+    "value": 0.08633048087441987,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Poprad-Ganovce_CLIM_init26Mar": {
+    "value": 0.10001458528823788,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "title_panel_d": {
+    "value": "(d) Leipzig, Germany",
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "obs_min_Leipzig": {
+    "value": 0.5526139736175537,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "obs_max_Leipzig": {
+    "value": 1.1101609468460083,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "obs_mean_Leipzig": {
+    "value": 0.8205258846282959,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_COMPO_init30Mar": {
+    "value": 0.5638138081887623,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_COMPO_init29Mar": {
+    "value": 0.3283040406104223,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_COMPO_init28Mar": {
+    "value": 0.20927871892297709,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_COMPO_init27Mar": {
+    "value": 0.24934167789088355,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_COMPO_init26Mar": {
+    "value": 0.22297103002759405,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_COMPO-CYC_init30Mar": {
+    "value": 0.2220919176844167,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_COMPO-CYC_init29Mar": {
+    "value": 0.2278241843923374,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_COMPO-CYC_init28Mar": {
+    "value": 0.2018913829823335,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_COMPO-CYC_init27Mar": {
+    "value": 0.22655868066129864,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_COMPO-CYC_init26Mar": {
+    "value": 0.20985151721555506,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_HYBRID_init30Mar": {
+    "value": 0.3140598439434428,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_HYBRID_init29Mar": {
+    "value": 0.24838094364345814,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_HYBRID_init28Mar": {
+    "value": 0.18557072510413916,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_HYBRID_init27Mar": {
+    "value": 0.196943036025321,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_HYBRID_init26Mar": {
+    "value": 0.18369568522053736,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_HYBRID-CYC_init30Mar": {
+    "value": 0.19188094588617485,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_HYBRID-CYC_init29Mar": {
+    "value": 0.20132022725763143,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_HYBRID-CYC_init28Mar": {
+    "value": 0.18199668613204986,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_HYBRID-CYC_init27Mar": {
+    "value": 0.19696926062121806,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_HYBRID-CYC_init26Mar": {
+    "value": 0.18274596704745,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_CLIM_init30Mar": {
+    "value": 0.10603248737200544,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_CLIM_init29Mar": {
+    "value": 0.10073768421179718,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_CLIM_init28Mar": {
+    "value": 0.10278370096727653,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_CLIM_init27Mar": {
+    "value": 0.10240670190365228,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  },
+  "model_mean_Leipzig_CLIM_init26Mar": {
+    "value": 0.09878528341650962,
+    "decimals": 3,
+    "source": "original code (AerosolAeronetComparison.compare_model_obs_aod_leadtime, make_all_plots_for_paper.py:486) run on the original inputs (ver0d model files, AERONET V3 L2 daily tables) with output redirected; values read from the figure objects. The PNG made this way is pixel-identical to the paper figure (HybridAerosolPaperHTML/dust_plot_for_paper3.png)."
+  }
+}

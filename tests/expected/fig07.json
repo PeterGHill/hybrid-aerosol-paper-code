@@ -1,0 +1,440 @@
+{
+ "panel_titles": {
+  "value": [
+   "(a) COMPO",
+   "(b) COMPO-CYC",
+   "(c) HYBRID",
+   "(d) HYBRID-CYC",
+   "(e) CLIM"
+  ],
+  "source": "panel titles of the paper figure AOD_EarthCARE_comparison.png (viewed 7 Dec 2026); order of fire_exp_dict (make_all_plots_for_paper.py:37-46)"
+ },
+ "legend_labels": {
+  "value": [
+   "EarthCARE",
+   "T+18h",
+   "T+42h",
+   "T+66h",
+   "T+90h",
+   "T+114h"
+  ],
+  "source": "legend of the paper figure (viewed); caption: lead times 18 to 114 h every 24 h (main.html:875-878)"
+ },
+ "ylabel": {
+  "value": "Aerosol Optical Depth at 355 nm",
+  "source": "y label of the paper figure (viewed); hybrid_paper_wildfire_case.py:277"
+ },
+ "latitude_range": {
+  "value": [
+   60,
+   30
+  ],
+  "source": "x axis of the paper figure runs from 60 to 30 N (viewed); hybrid_paper_wildfire_case.py:245 lat_range"
+ },
+ "aod_limits": {
+  "value": [
+   0,
+   6
+  ],
+  "source": "y axes of the paper figure run from 0 to 6 (viewed); hybrid_paper_wildfire_case.py:276"
+ },
+ "earthcare_aod_fill_mean": {
+  "value": 1.6333152241394169,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean of SmoothedOpticalDepth_fill for 30 < latitude < 60"
+ },
+ "earthcare_aod_fill_max": {
+  "value": 4.305207252502441,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max of SmoothedOpticalDepth_fill, 30-60 N"
+ },
+ "earthcare_aod_max_band_mean": {
+  "value": 2.0857335922234586,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean of the upper uncertainty (SmoothedOpticalDepth_max), 30-60 N"
+ },
+ "earthcare_aod_min_band_mean": {
+  "value": 1.180896855057008,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean of the lower uncertainty (SmoothedOpticalDepth_min), 30-60 N"
+ },
+ "aod_mean_COMPO_T+18h": {
+  "value": 1.9790285242580863,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_COMPO_T+18h": {
+  "value": 5.370849752257362,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_COMPO_T+18h": {
+  "value": 0.35673556664290806,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_COMPO_T+42h": {
+  "value": 1.7906586556247719,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_COMPO_T+42h": {
+  "value": 6.466654233642935,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_COMPO_T+42h": {
+  "value": 0.49572344975053456,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_COMPO_T+66h": {
+  "value": 1.346542321621487,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_COMPO_T+66h": {
+  "value": 3.045972116965181,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_COMPO_T+66h": {
+  "value": 0.3920171062009979,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_COMPO_T+90h": {
+  "value": 1.0944572745053764,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_COMPO_T+90h": {
+  "value": 2.7869596217241632,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_COMPO_T+90h": {
+  "value": 0.10192444761225944,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_COMPO_T+114h": {
+  "value": 0.8172564577898354,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_COMPO_T+114h": {
+  "value": 2.437166512501393,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_COMPO_T+114h": {
+  "value": 0.13542409123307197,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_COMPO-CYC_T+18h": {
+  "value": 0.6290858506523589,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_COMPO-CYC_T+18h": {
+  "value": 2.12524751874432,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_COMPO-CYC_T+18h": {
+  "value": 0.045616535994297935,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_COMPO-CYC_T+42h": {
+  "value": 0.6259027353045123,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_COMPO-CYC_T+42h": {
+  "value": 2.4946176125359636,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_COMPO-CYC_T+42h": {
+  "value": 0.04526015680684248,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_COMPO-CYC_T+66h": {
+  "value": 0.5874106463034656,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_COMPO-CYC_T+66h": {
+  "value": 1.519704679749294,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_COMPO-CYC_T+66h": {
+  "value": 0.013898788310762652,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_COMPO-CYC_T+90h": {
+  "value": 0.6469138072264117,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_COMPO-CYC_T+90h": {
+  "value": 1.9564011775424144,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_COMPO-CYC_T+90h": {
+  "value": 0.07840342124019957,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_COMPO-CYC_T+114h": {
+  "value": 0.4606826605985438,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_COMPO-CYC_T+114h": {
+  "value": 1.715901917242794,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_COMPO-CYC_T+114h": {
+  "value": 0.06878118317890235,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_HYBRID_T+18h": {
+  "value": 1.4643009843136159,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_HYBRID_T+18h": {
+  "value": 3.7605209132965287,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_HYBRID_T+18h": {
+  "value": 0.5160370634354954,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_HYBRID_T+42h": {
+  "value": 1.3187720733550148,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_HYBRID_T+42h": {
+  "value": 4.376268292842886,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_HYBRID_T+42h": {
+  "value": 0.3909479686386315,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_HYBRID_T+66h": {
+  "value": 1.0253299957552022,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_HYBRID_T+66h": {
+  "value": 2.4589070071144996,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_HYBRID_T+66h": {
+  "value": 0.30933713471133284,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_HYBRID_T+90h": {
+  "value": 0.8479065801390226,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_HYBRID_T+90h": {
+  "value": 2.0967832028640103,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_HYBRID_T+90h": {
+  "value": 0.09052031361368496,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_HYBRID_T+114h": {
+  "value": 0.644616409279218,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_HYBRID_T+114h": {
+  "value": 1.5967952352867134,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_HYBRID_T+114h": {
+  "value": 0.04918032786885246,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_HYBRID-CYC_T+18h": {
+  "value": 0.5420263921374089,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_HYBRID-CYC_T+18h": {
+  "value": 1.4928964905903974,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_HYBRID-CYC_T+18h": {
+  "value": 0.0,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_HYBRID-CYC_T+42h": {
+  "value": 0.5256217303146259,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_HYBRID-CYC_T+42h": {
+  "value": 1.983369921631307,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_HYBRID-CYC_T+42h": {
+  "value": 0.02459016393442623,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_HYBRID-CYC_T+66h": {
+  "value": 0.4813981551677474,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_HYBRID-CYC_T+66h": {
+  "value": 1.219175654947398,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_HYBRID-CYC_T+66h": {
+  "value": 0.0,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_HYBRID-CYC_T+90h": {
+  "value": 0.5556354594187787,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_HYBRID-CYC_T+90h": {
+  "value": 1.520515010188024,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_HYBRID-CYC_T+90h": {
+  "value": 0.07840342124019957,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_HYBRID-CYC_T+114h": {
+  "value": 0.41492014577789765,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_HYBRID-CYC_T+114h": {
+  "value": 1.3621904031125533,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_HYBRID-CYC_T+114h": {
+  "value": 0.039201710620099785,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_CLIM_T+18h": {
+  "value": 0.18072628871552096,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_CLIM_T+18h": {
+  "value": 0.2995606782906669,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_CLIM_T+18h": {
+  "value": 0.0,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_CLIM_T+42h": {
+  "value": 0.1788514434748647,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_CLIM_T+42h": {
+  "value": 0.32108429487011514,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_CLIM_T+42h": {
+  "value": 0.0,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_CLIM_T+66h": {
+  "value": 0.17666998250408444,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_CLIM_T+66h": {
+  "value": 0.288040968037249,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_CLIM_T+66h": {
+  "value": 0.0,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_CLIM_T+90h": {
+  "value": 0.18611105748832502,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_CLIM_T+90h": {
+  "value": 0.3281023763634769,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_CLIM_T+90h": {
+  "value": 0.0,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "aod_mean_CLIM_T+114h": {
+  "value": 0.1764395550260112,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: mean model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "aod_max_CLIM_T+114h": {
+  "value": 0.34687464199039436,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: max model AOD (355 nm, smoothed) for 30-60 N"
+ },
+ "fraction_within_earthcare_range_CLIM_T+114h": {
+  "value": 0.0,
+  "decimals": 4,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: fraction of points (EarthCARE and model valid, 30-60 N) with model AOD inside the EarthCARE uncertainty range (text: COMPO \"consistently lying within\" it for lead times < 72 h, main.html:862-868)"
+ },
+ "acknowledgement": {
+  "value": "Data provided by the European Space Agency (ESA).",
+  "source": "wording required by ESA"
+ }
+}

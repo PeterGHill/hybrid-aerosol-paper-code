@@ -1,0 +1,302 @@
+{
+ "panel_titles": {
+  "value": [
+   "(a) 36.3 N to 38.3 N; T+18h",
+   "(b) 44.0 N to 46.0 N; T+18h",
+   "(c) 49.0 N to 51.0 N; T+18h",
+   "(d) 36.3 N to 38.3 N; T+66h",
+   "(e) 44.0 N to 46.0 N; T+66h",
+   "(f) 49.0 N to 51.0 N; T+66h",
+   "(g) 36.3 N to 38.3 N; T+114h",
+   "(h) 44.0 N to 46.0 N; T+114h",
+   "(i) 49.0 N to 51.0 N; T+114h"
+  ],
+  "source": "panel titles of the paper figure ExtProfile_EarthCARE_comparison.png (viewed 7 Dec 2026); caption main.html:910-917. Figure order: row = lead time, column = band"
+ },
+ "legend_labels": {
+  "value": [
+   "EarthCARE",
+   "COMPO",
+   "COMPO-CYC",
+   "HYBRID",
+   "HYBRID-CYC",
+   "CLIM"
+  ],
+  "source": "legend of the paper figure (viewed)"
+ },
+ "xlabel": {
+  "value": "Aerosol Extinction ($\\mathregular{km^{-1}}$)",
+  "source": "x label of the paper figure (viewed); hybrid_paper_wildfire_case.py:332"
+ },
+ "ylabel": {
+  "value": "Altitude (km)",
+  "source": "y label of the paper figure (viewed); hybrid_paper_wildfire_case.py:331"
+ },
+ "xmax_km-1_36.3-38.3N": {
+  "value": 0.5,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: upper x limit (1000 * maxval) of the panels of this band"
+ },
+ "earthcare_max_km-1_36.3-38.3N": {
+  "value": 0.30592334270477295,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean EarthCARE profile"
+ },
+ "max_km-1_COMPO_T+18h_36.3-38.3N": {
+  "value": 0.32728009278925546,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_COMPO-CYC_T+18h_36.3-38.3N": {
+  "value": 0.0764453381671537,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID_T+18h_36.3-38.3N": {
+  "value": 0.2826925082336154,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID-CYC_T+18h_36.3-38.3N": {
+  "value": 0.10567839929202082,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_CLIM_T+18h_36.3-38.3N": {
+  "value": 0.0890900475015448,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_COMPO_T+66h_36.3-38.3N": {
+  "value": 0.49661971975965413,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_COMPO-CYC_T+66h_36.3-38.3N": {
+  "value": 0.09512266087142879,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID_T+66h_36.3-38.3N": {
+  "value": 0.38554238899299587,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID-CYC_T+66h_36.3-38.3N": {
+  "value": 0.12648646058422572,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_CLIM_T+66h_36.3-38.3N": {
+  "value": 0.10577335070523596,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_COMPO_T+114h_36.3-38.3N": {
+  "value": 0.1565652849874143,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_COMPO-CYC_T+114h_36.3-38.3N": {
+  "value": 0.09402694508501007,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID_T+114h_36.3-38.3N": {
+  "value": 0.145885421472298,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID-CYC_T+114h_36.3-38.3N": {
+  "value": 0.11323692026055374,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_CLIM_T+114h_36.3-38.3N": {
+  "value": 0.1067669949586798,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "xmax_km-1_44.0-46.0N": {
+  "value": 1.0,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: upper x limit (1000 * maxval) of the panels of this band"
+ },
+ "earthcare_max_km-1_44.0-46.0N": {
+  "value": 0.6608552932739258,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean EarthCARE profile"
+ },
+ "max_km-1_COMPO_T+18h_44.0-46.0N": {
+  "value": 0.8905881263207625,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_COMPO-CYC_T+18h_44.0-46.0N": {
+  "value": 0.13330036929647518,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID_T+18h_44.0-46.0N": {
+  "value": 0.5624912793986043,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID-CYC_T+18h_44.0-46.0N": {
+  "value": 0.125579501498124,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_CLIM_T+18h_44.0-46.0N": {
+  "value": 0.09301083115025457,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_COMPO_T+66h_44.0-46.0N": {
+  "value": 0.5370207359396583,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_COMPO-CYC_T+66h_44.0-46.0N": {
+  "value": 0.29582699793804057,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID_T+66h_44.0-46.0N": {
+  "value": 0.41373384300693394,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID-CYC_T+66h_44.0-46.0N": {
+  "value": 0.24029631911811195,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_CLIM_T+66h_44.0-46.0N": {
+  "value": 0.12579229526738406,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_COMPO_T+114h_44.0-46.0N": {
+  "value": 0.19859337495106152,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_COMPO-CYC_T+114h_44.0-46.0N": {
+  "value": 0.08934402479996453,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID_T+114h_44.0-46.0N": {
+  "value": 0.19041519753964387,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID-CYC_T+114h_44.0-46.0N": {
+  "value": 0.10948824993049351,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_CLIM_T+114h_44.0-46.0N": {
+  "value": 0.08471920035424431,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "xmax_km-1_49.0-51.0N": {
+  "value": 1.7000000000000002,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: upper x limit (1000 * maxval) of the panels of this band"
+ },
+ "earthcare_max_km-1_49.0-51.0N": {
+  "value": 1.2127013206481934,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean EarthCARE profile"
+ },
+ "max_km-1_COMPO_T+18h_49.0-51.0N": {
+  "value": 1.6245185553477008,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_COMPO-CYC_T+18h_49.0-51.0N": {
+  "value": 0.6090468966363474,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID_T+18h_49.0-51.0N": {
+  "value": 1.1710754148183464,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID-CYC_T+18h_49.0-51.0N": {
+  "value": 0.48652793141435857,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_CLIM_T+18h_49.0-51.0N": {
+  "value": 0.04799899835392677,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_COMPO_T+66h_49.0-51.0N": {
+  "value": 0.8863653075241275,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_COMPO-CYC_T+66h_49.0-51.0N": {
+  "value": 0.42240910748822263,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID_T+66h_49.0-51.0N": {
+  "value": 0.7347664245217,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID-CYC_T+66h_49.0-51.0N": {
+  "value": 0.33716088952086076,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_CLIM_T+66h_49.0-51.0N": {
+  "value": 0.06177325158068659,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_COMPO_T+114h_49.0-51.0N": {
+  "value": 0.7018323587913555,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_COMPO-CYC_T+114h_49.0-51.0N": {
+  "value": 0.3570053734101052,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID_T+114h_49.0-51.0N": {
+  "value": 0.4579317690212153,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_HYBRID-CYC_T+114h_49.0-51.0N": {
+  "value": 0.2591641120690837,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "max_km-1_CLIM_T+114h_49.0-51.0N": {
+  "value": 0.04394100809067539,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: maximum of the mean model profile (masked where EarthCARE has no mean)"
+ },
+ "profiles_per_band": {
+  "value": [
+   218,
+   219,
+   220
+  ],
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: EarthCARE profiles with latitude inside the band"
+ },
+ "acknowledgement": {
+  "value": "Data provided by the European Space Agency (ESA).",
+  "source": "wording required by ESA"
+ }
+}

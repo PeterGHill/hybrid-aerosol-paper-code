@@ -1,0 +1,66 @@
+{
+  "panel_titles": {
+    "value": ["(a) Multispectral Imager channels 1-3 RGB", "(b) EarthCARE", "(c) COMPO", "(d) HYBRID", "(e) CLIM"],
+    "source": "panel titles of the paper figure EarthCARE_model_cross_section.png (viewed 7 Dec 2026); caption main.html:842-853"
+  },
+  "latitude_tick_labels": {
+    "value": ["60.0/-63.7", "55.0/-66.2", "50.0/-68.2", "45.0/-69.9", "40.0/-71.3", "35.0/-72.6"],
+    "source": "x-axis labels (latitude/longitude) of the paper figure (viewed); original code add_lat_ticks on the ESA file"
+  },
+  "colourbar_label": {
+    "value": "355 nm Aerosol extinction ($\\mathregular{m^{-1}}$)",
+    "source": "colour bar label of the paper figure (viewed); plot_earthcare_cams_frame.py:503"
+  },
+  "colourbar_min": {
+    "value": 1e-05, "rtol": 1e-9,
+    "source": "colour bar of the paper figure starts at 10^-5 m-1 (viewed); plot_earthcare_cams_frame.py:494"
+  },
+  "colourbar_max": {
+    "value": 0.001, "rtol": 1e-9,
+    "source": "colour bar of the paper figure ends at 10^-3 m-1 (viewed); plot_earthcare_cams_frame.py:495"
+  },
+  "height_limit_km": {
+    "value": 12.0, "decimals": 6,
+    "source": "y axes of the paper figure run 0-12 km (viewed); hybrid_paper_wildfire_case.py:241 (ylim1=[0,12])"
+  },
+  "profiles_in_window": {
+    "value": 3289,
+    "source": "original code on the original inputs: EarthCARE profiles with 30 < latitude < 60 (lat_range=[30,60])"
+  },
+  "earthcare_valid_pixels_in_window": {
+    "value": 675180,
+    "source": "original code on the original inputs: EarthCARE pixels with extinction in the plotted window (quality_status <= 1, aerosol classes)"
+  },
+  "model_initialization_time": {
+    "value": "2024-08-16T00:00Z",
+    "source": "paper caption (main.html:852-853): 'simulations initialised at 00 UTC on the same day'"
+  },
+  "model_valid_time": {
+    "value": "2024-08-16T18:00Z",
+    "source": "paper caption: 'Simulated aerosol extinction at 1800 UTC'"
+  },
+  "model_expvers": {
+    "value": "COMPO=j20z, HYBRID=jdcw, CLIM=j2i1",
+    "source": "make_all_plots_for_paper.py:37-46 and :497 (cross_section_plot with COMPO, HYBRID, CLIM); the paper PNG is byte-identical to the output of the original code with these experiments"
+  },
+  "mean_ext355_EarthCARE_m-1": {
+    "value": 4.919047569273971e-05, "rtol": 1e-4,
+    "source": "original code on the original inputs: mean EarthCARE extinction over the valid pixels of the plotted window"
+  },
+  "mean_ext355_COMPO_m-1": {
+    "value": 4.257599428326779e-05, "rtol": 1e-4,
+    "source": "original code on the original inputs: mean COMPO extinction where EarthCARE has data (window)"
+  },
+  "mean_ext355_HYBRID_m-1": {
+    "value": 3.110406868939133e-05, "rtol": 1e-4,
+    "source": "original code on the original inputs: mean HYBRID extinction where EarthCARE has data (window); text: 'HYBRID predicts lower values of extinction than COMPO and observed'"
+  },
+  "mean_ext355_CLIM_m-1": {
+    "value": 4.7722371565523895e-06, "rtol": 1e-4,
+    "source": "original code on the original inputs: mean CLIM extinction where EarthCARE has data (window); text: 'CLIM ... much smaller values of extinction'"
+  },
+  "acknowledgement": {
+    "value": "Data provided by the European Space Agency (ESA).",
+    "source": "wording required by ESA"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "title_panel_a": {
+    "value": "(a) Observations",
+    "source": "panel titles and colour-bar label of the paper figure ssrd_day000_error_map.png (HybridAerosolPaperHTML, viewed 7 Dec 2026) and its caption in main.html: (a) measured values, (b) error CLIM, (c) error HYBRID, (d) difference in mean absolute error HYBRID - CLIM"
+  },
+  "title_panel_b": {
+    "value": "(b) CLIM - Observations",
+    "source": "panel titles and colour-bar label of the paper figure ssrd_day000_error_map.png (HybridAerosolPaperHTML, viewed 7 Dec 2026) and its caption in main.html: (a) measured values, (b) error CLIM, (c) error HYBRID, (d) difference in mean absolute error HYBRID - CLIM"
+  },
+  "title_panel_c": {
+    "value": "(c) HYBRID - Observations",
+    "source": "panel titles and colour-bar label of the paper figure ssrd_day000_error_map.png (HybridAerosolPaperHTML, viewed 7 Dec 2026) and its caption in main.html: (a) measured values, (b) error CLIM, (c) error HYBRID, (d) difference in mean absolute error HYBRID - CLIM"
+  },
+  "title_panel_d": {
+    "value": "(d) HYBRID MAE - CLIM MAE",
+    "source": "panel titles and colour-bar label of the paper figure ssrd_day000_error_map.png (HybridAerosolPaperHTML, viewed 7 Dec 2026) and its caption in main.html: (a) measured values, (b) error CLIM, (c) error HYBRID, (d) difference in mean absolute error HYBRID - CLIM"
+  },
+  "colourbar_label": {
+    "value": "Surf solar\n SW rad (W m-2)",
+    "source": "colour-bar title of the paper figure (viewed); original hybrid_aer_case_study.py:ylabel_dict['ssrd']"
+  },
+  "units": {
+    "value": "W m-2",
+    "source": "paper figure colour-bar label; units of ssrd_3h_mean and ghi_3h_mean in the data files"
+  },
+  "n_stations_with_open_obs": {
+    "value": 387,
+    "source": "station count of open_synop_radiation_20240330.nc and of open_synop_station_mapping.csv (retrieval/synop_radiation.md: 387 of 618 matched); all 387 are in the pickles"
+  },
+  "n_stations_dropped_no_obs": {
+    "value": 0,
+    "source": "original filter 'all NaN obs' (hybrid_aer_case_study.py:378-382) applied to the 387 open stations: every station has 8 valid 3-hourly means (mapping CSV, valid_intervals = 8)"
+  },
+  "n_stations_dropped_low_obs": {
+    "value": 0,
+    "source": "original error formulas (hybrid_aer_case_study.py:402-424 daily mean of steps 3-24 h, :501-520 errors and colour limits) re-run on the model values of the ECMWF pickles $HOME/hybrid_aer_case_study_data/20240330_rd-{j20g,jdbm}_0to240by3_ssrd.pkl (CLIM, HYBRID), restricted to the 387 stations of open_synop_radiation_20240330.nc, with the daily mean of the open observations (that file) in place of the ECMWF SYNOP values; station filters of compare_all_synop_sites applied to the ECMWF pickle as in the original; computed independently of the figure script; low-obs filter (:384-391) removes none of the 387 stations (the 22 stations it removes from the paper figure are Italian and have no open data)"
+  },
+  "n_stations_plotted": {
+    "value": 387,
+    "source": "original error formulas (hybrid_aer_case_study.py:402-424 daily mean of steps 3-24 h, :501-520 errors and colour limits) re-run on the model values of the ECMWF pickles $HOME/hybrid_aer_case_study_data/20240330_rd-{j20g,jdbm}_0to240by3_ssrd.pkl (CLIM, HYBRID), restricted to the 387 stations of open_synop_radiation_20240330.nc, with the daily mean of the open observations (that file) in place of the ECMWF SYNOP values; station filters of compare_all_synop_sites applied to the ECMWF pickle as in the original; computed independently of the figure script"
+  },
+  "n_stations_plotted_with_valid_error": {
+    "value": 387,
+    "source": "original error formulas (hybrid_aer_case_study.py:402-424 daily mean of steps 3-24 h, :501-520 errors and colour limits) re-run on the model values of the ECMWF pickles $HOME/hybrid_aer_case_study_data/20240330_rd-{j20g,jdbm}_0to240by3_ssrd.pkl (CLIM, HYBRID), restricted to the 387 stations of open_synop_radiation_20240330.nc, with the daily mean of the open observations (that file) in place of the ECMWF SYNOP values; station filters of compare_all_synop_sites applied to the ECMWF pickle as in the original; computed independently of the figure script"
+  },
+  "n_stations_dmi": {
+    "value": 24,
+    "source": "open_synop_station_mapping.csv / retrieval/synop_radiation.md source table (all matched stations of the source are inside the plotted region and kept)"
+  },
+  "n_stations_dwd": {
+    "value": 108,
+    "source": "open_synop_station_mapping.csv / retrieval/synop_radiation.md source table (all matched stations of the source are inside the plotted region and kept)"
+  },
+  "n_stations_knmi": {
+    "value": 32,
+    "source": "open_synop_station_mapping.csv / retrieval/synop_radiation.md source table (all matched stations of the source are inside the plotted region and kept)"
+  },
+  "n_stations_meteofrance": {
+    "value": 95,
+    "source": "open_synop_station_mapping.csv / retrieval/synop_radiation.md source table (all matched stations of the source are inside the plotted region and kept)"
+  },
+  "n_stations_meteoswiss": {
+    "value": 128,
+    "source": "open_synop_station_mapping.csv / retrieval/synop_radiation.md source table (all matched stations of the source are inside the plotted region and kept)"
+  },
+  "mean_obs": {
+    "value": 106.14934450299154,
+    "rtol": 0.001,
+    "source": "original error formulas (hybrid_aer_case_study.py:402-424 daily mean of steps 3-24 h, :501-520 errors and colour limits) re-run on the model values of the ECMWF pickles $HOME/hybrid_aer_case_study_data/20240330_rd-{j20g,jdbm}_0to240by3_ssrd.pkl (CLIM, HYBRID), restricted to the 387 stations of open_synop_radiation_20240330.nc, with the daily mean of the open observations (that file) in place of the ECMWF SYNOP values; station filters of compare_all_synop_sites applied to the ECMWF pickle as in the original; computed independently of the figure script; tolerance rtol 0.001 = 0.106 W m-2: the open and the ECMWF observations of the same stations differ by 0.02 W m-2 on average and by at most 1.57 W m-2 (station 07586) in the daily mean (retrieval/synop_radiation.md), so a re-download of revised open data could change this value by up to the tolerance; the tolerance is not looser than that"
+  },
+  "min_obs": {
+    "value": 21.25000013411045,
+    "rtol": 0.01,
+    "source": "original error formulas (hybrid_aer_case_study.py:402-424 daily mean of steps 3-24 h, :501-520 errors and colour limits) re-run on the model values of the ECMWF pickles $HOME/hybrid_aer_case_study_data/20240330_rd-{j20g,jdbm}_0to240by3_ssrd.pkl (CLIM, HYBRID), restricted to the 387 stations of open_synop_radiation_20240330.nc, with the daily mean of the open observations (that file) in place of the ECMWF SYNOP values; station filters of compare_all_synop_sites applied to the ECMWF pickle as in the original; computed independently of the figure script; tolerance rtol 0.01 = 0.213 W m-2: the open and the ECMWF observations of the same stations differ by 0.02 W m-2 on average and by at most 1.57 W m-2 (station 07586) in the daily mean (retrieval/synop_radiation.md), so a re-download of revised open data could change this value by up to the tolerance; the tolerance is not looser than that"
+  },
+  "max_obs": {
+    "value": 256.48148421850055,
+    "rtol": 0.002,
+    "source": "original error formulas (hybrid_aer_case_study.py:402-424 daily mean of steps 3-24 h, :501-520 errors and colour limits) re-run on the model values of the ECMWF pickles $HOME/hybrid_aer_case_study_data/20240330_rd-{j20g,jdbm}_0to240by3_ssrd.pkl (CLIM, HYBRID), restricted to the 387 stations of open_synop_radiation_20240330.nc, with the daily mean of the open observations (that file) in place of the ECMWF SYNOP values; station filters of compare_all_synop_sites applied to the ECMWF pickle as in the original; computed independently of the figure script; tolerance rtol 0.002 = 0.513 W m-2: the open and the ECMWF observations of the same stations differ by 0.02 W m-2 on average and by at most 1.57 W m-2 (station 07586) in the daily mean (retrieval/synop_radiation.md), so a re-download of revised open data could change this value by up to the tolerance; the tolerance is not looser than that"
+  },
+  "mean_error_CLIM": {
+    "value": 29.05788914407652,
+    "rtol": 0.003,
+    "source": "original error formulas (hybrid_aer_case_study.py:402-424 daily mean of steps 3-24 h, :501-520 errors and colour limits) re-run on the model values of the ECMWF pickles $HOME/hybrid_aer_case_study_data/20240330_rd-{j20g,jdbm}_0to240by3_ssrd.pkl (CLIM, HYBRID), restricted to the 387 stations of open_synop_radiation_20240330.nc, with the daily mean of the open observations (that file) in place of the ECMWF SYNOP values; station filters of compare_all_synop_sites applied to the ECMWF pickle as in the original; computed independently of the figure script; tolerance rtol 0.003 = 0.087 W m-2: the open and the ECMWF observations of the same stations differ by 0.02 W m-2 on average and by at most 1.57 W m-2 (station 07586) in the daily mean (retrieval/synop_radiation.md), so a re-download of revised open data could change this value by up to the tolerance; the tolerance is not looser than that"
+  },
+  "mean_abs_error_CLIM": {
+    "value": 43.59398464881454,
+    "rtol": 0.003,
+    "source": "original error formulas (hybrid_aer_case_study.py:402-424 daily mean of steps 3-24 h, :501-520 errors and colour limits) re-run on the model values of the ECMWF pickles $HOME/hybrid_aer_case_study_data/20240330_rd-{j20g,jdbm}_0to240by3_ssrd.pkl (CLIM, HYBRID), restricted to the 387 stations of open_synop_radiation_20240330.nc, with the daily mean of the open observations (that file) in place of the ECMWF SYNOP values; station filters of compare_all_synop_sites applied to the ECMWF pickle as in the original; computed independently of the figure script; tolerance rtol 0.003 = 0.131 W m-2: the open and the ECMWF observations of the same stations differ by 0.02 W m-2 on average and by at most 1.57 W m-2 (station 07586) in the daily mean (retrieval/synop_radiation.md), so a re-download of revised open data could change this value by up to the tolerance; the tolerance is not looser than that"
+  },
+  "mean_error_HYBRID": {
+    "value": 24.81628008504825,
+    "rtol": 0.003,
+    "source": "original error formulas (hybrid_aer_case_study.py:402-424 daily mean of steps 3-24 h, :501-520 errors and colour limits) re-run on the model values of the ECMWF pickles $HOME/hybrid_aer_case_study_data/20240330_rd-{j20g,jdbm}_0to240by3_ssrd.pkl (CLIM, HYBRID), restricted to the 387 stations of open_synop_radiation_20240330.nc, with the daily mean of the open observations (that file) in place of the ECMWF SYNOP values; station filters of compare_all_synop_sites applied to the ECMWF pickle as in the original; computed independently of the figure script; tolerance rtol 0.003 = 0.074 W m-2: the open and the ECMWF observations of the same stations differ by 0.02 W m-2 on average and by at most 1.57 W m-2 (station 07586) in the daily mean (retrieval/synop_radiation.md), so a re-download of revised open data could change this value by up to the tolerance; the tolerance is not looser than that"
+  },
+  "mean_abs_error_HYBRID": {
+    "value": 37.59123654979054,
+    "rtol": 0.003,
+    "source": "original error formulas (hybrid_aer_case_study.py:402-424 daily mean of steps 3-24 h, :501-520 errors and colour limits) re-run on the model values of the ECMWF pickles $HOME/hybrid_aer_case_study_data/20240330_rd-{j20g,jdbm}_0to240by3_ssrd.pkl (CLIM, HYBRID), restricted to the 387 stations of open_synop_radiation_20240330.nc, with the daily mean of the open observations (that file) in place of the ECMWF SYNOP values; station filters of compare_all_synop_sites applied to the ECMWF pickle as in the original; computed independently of the figure script; tolerance rtol 0.003 = 0.113 W m-2: the open and the ECMWF observations of the same stations differ by 0.02 W m-2 on average and by at most 1.57 W m-2 (station 07586) in the daily mean (retrieval/synop_radiation.md), so a re-download of revised open data could change this value by up to the tolerance; the tolerance is not looser than that"
+  },
+  "n_stations_hybrid_error_smaller": {
+    "value": 246,
+    "rtol": 0.01,
+    "source": "original error formulas (hybrid_aer_case_study.py:402-424 daily mean of steps 3-24 h, :501-520 errors and colour limits) re-run on the model values of the ECMWF pickles $HOME/hybrid_aer_case_study_data/20240330_rd-{j20g,jdbm}_0to240by3_ssrd.pkl (CLIM, HYBRID), restricted to the 387 stations of open_synop_radiation_20240330.nc, with the daily mean of the open observations (that file) in place of the ECMWF SYNOP values; station filters of compare_all_synop_sites applied to the ECMWF pickle as in the original; computed independently of the figure script; counts stations with |HYBRID error| < |CLIM error| (blue in panel d); tolerance rtol 0.01 = +-2 stations: with the ECMWF observations of the same stations the count is 247, and 32 stations have |difference of absolute errors| < 1.57 W m-2"
+  },
+  "n_stations_hybrid_error_larger": {
+    "value": 141,
+    "rtol": 0.01,
+    "source": "original error formulas (hybrid_aer_case_study.py:402-424 daily mean of steps 3-24 h, :501-520 errors and colour limits) re-run on the model values of the ECMWF pickles $HOME/hybrid_aer_case_study_data/20240330_rd-{j20g,jdbm}_0to240by3_ssrd.pkl (CLIM, HYBRID), restricted to the 387 stations of open_synop_radiation_20240330.nc, with the daily mean of the open observations (that file) in place of the ECMWF SYNOP values; station filters of compare_all_synop_sites applied to the ECMWF pickle as in the original; computed independently of the figure script; counts stations with |HYBRID error| > |CLIM error| (red in panel d); tolerance rtol 0.01 = +-1 station: with the ECMWF observations the count is 140"
+  },
+  "mean_abs_error_difference_hybrid_minus_clim": {
+    "value": -6.002748099024008,
+    "rtol": 0.01,
+    "source": "original error formulas (hybrid_aer_case_study.py:402-424 daily mean of steps 3-24 h, :501-520 errors and colour limits) re-run on the model values of the ECMWF pickles $HOME/hybrid_aer_case_study_data/20240330_rd-{j20g,jdbm}_0to240by3_ssrd.pkl (CLIM, HYBRID), restricted to the 387 stations of open_synop_radiation_20240330.nc, with the daily mean of the open observations (that file) in place of the ECMWF SYNOP values; station filters of compare_all_synop_sites applied to the ECMWF pickle as in the original; computed independently of the figure script; tolerance rtol 0.01 = 0.060 W m-2: the open and the ECMWF observations of the same stations differ by 0.02 W m-2 on average and by at most 1.57 W m-2 (station 07586) in the daily mean (retrieval/synop_radiation.md), so a re-download of revised open data could change this value by up to the tolerance; the tolerance is not looser than that"
+  },
+  "colour_limit_errors": {
+    "value": 96.99762743676135,
+    "rtol": 0.005,
+    "source": "original error formulas (hybrid_aer_case_study.py:402-424 daily mean of steps 3-24 h, :501-520 errors and colour limits) re-run on the model values of the ECMWF pickles $HOME/hybrid_aer_case_study_data/20240330_rd-{j20g,jdbm}_0to240by3_ssrd.pkl (CLIM, HYBRID), restricted to the 387 stations of open_synop_radiation_20240330.nc, with the daily mean of the open observations (that file) in place of the ECMWF SYNOP values; station filters of compare_all_synop_sites applied to the ECMWF pickle as in the original; computed independently of the figure script; tolerance rtol 0.005 = 0.485 W m-2: the open and the ECMWF observations of the same stations differ by 0.02 W m-2 on average and by at most 1.57 W m-2 (station 07586) in the daily mean (retrieval/synop_radiation.md), so a re-download of revised open data could change this value by up to the tolerance; the tolerance is not looser than that"
+  },
+  "colour_limit_mae_difference": {
+    "value": 47.03210828693297,
+    "rtol": 0.01,
+    "source": "original error formulas (hybrid_aer_case_study.py:402-424 daily mean of steps 3-24 h, :501-520 errors and colour limits) re-run on the model values of the ECMWF pickles $HOME/hybrid_aer_case_study_data/20240330_rd-{j20g,jdbm}_0to240by3_ssrd.pkl (CLIM, HYBRID), restricted to the 387 stations of open_synop_radiation_20240330.nc, with the daily mean of the open observations (that file) in place of the ECMWF SYNOP values; station filters of compare_all_synop_sites applied to the ECMWF pickle as in the original; computed independently of the figure script; tolerance rtol 0.01 = 0.470 W m-2: the open and the ECMWF observations of the same stations differ by 0.02 W m-2 on average and by at most 1.57 W m-2 (station 07586) in the daily mean (retrieval/synop_radiation.md), so a re-download of revised open data could change this value by up to the tolerance; the tolerance is not looser than that"
+  },
+  "expver_CLIM": {
+    "value": "j20g",
+    "source": "make_all_plots_for_paper.py:488 (exp_names=['j20g','jdbm'], labels CLIM, HYBRID)"
+  },
+  "expver_HYBRID": {
+    "value": "jdbm",
+    "source": "make_all_plots_for_paper.py:488"
+  }
+}

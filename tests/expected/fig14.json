@@ -1,0 +1,222 @@
+{
+  "level_hPa": {
+    "value": 925.0,
+    "source": "paper caption (main.html:1280) and make_all_plots_for_paper.py:507 diff_level_hpa=925.0",
+    "rtol": 1e-09
+  },
+  "colorbar_limit_heating_diff": {
+    "value": 10.427471866244955,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "heating_diff_DJF_SE_Atlantic_mean": {
+    "value": 2.758864993252311,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "heating_diff_DJF_NW_Africa_mean": {
+    "value": 2.4817947480210627,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "heating_diff_DJF_global_mean": {
+    "value": 2.414660386785712,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "heating_diff_JJA_SE_Atlantic_mean": {
+    "value": 6.684263576241224,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "heating_diff_JJA_NW_Africa_mean": {
+    "value": -1.3385131166152915,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "heating_diff_JJA_global_mean": {
+    "value": 2.877852517148734,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "colorbar_limit_thickness_diff": {
+    "value": 0.8703301778435691,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "thickness_diff_DJF_SE_Atlantic_mean": {
+    "value": 0.3650346282979436,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "thickness_diff_DJF_NW_Africa_mean": {
+    "value": 0.05418456521309515,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "thickness_diff_DJF_global_mean": {
+    "value": 0.2044063444837066,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "thickness_diff_JJA_SE_Atlantic_mean": {
+    "value": 0.8454736036811549,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "thickness_diff_JJA_NW_Africa_mean": {
+    "value": -0.04652877675452756,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "thickness_diff_JJA_global_mean": {
+    "value": 0.19693529350525069,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "colorbar_limit_z925_diff": {
+    "value": 0.5773363009095186,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "z925_diff_DJF_SE_Atlantic_mean": {
+    "value": 0.14641567587510068,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "z925_diff_DJF_NW_Africa_mean": {
+    "value": 0.1691678749151869,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "z925_diff_DJF_global_mean": {
+    "value": 0.0437519577852362,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "z925_diff_JJA_SE_Atlantic_mean": {
+    "value": -0.2883419424084601,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "z925_diff_JJA_NW_Africa_mean": {
+    "value": 0.4096627140647778,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "z925_diff_JJA_global_mean": {
+    "value": 0.048919983793623334,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "colorbar_limit_v925_diff": {
+    "value": 0.13206359885632984,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "v925_diff_DJF_SE_Atlantic_mean": {
+    "value": 0.025821477302580737,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "v925_diff_DJF_NW_Africa_mean": {
+    "value": 0.02832557440996104,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "v925_diff_DJF_global_mean": {
+    "value": 0.0013904847976239896,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "v925_diff_JJA_SE_Atlantic_mean": {
+    "value": -0.012255092561689796,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "v925_diff_JJA_NW_Africa_mean": {
+    "value": -0.02480920969318084,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "v925_diff_JJA_global_mean": {
+    "value": -0.004064650702823778,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "colorbar_limit_u925_diff": {
+    "value": 0.11825391650199647,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "u925_diff_DJF_SE_Atlantic_mean": {
+    "value": -0.014715016049864542,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "u925_diff_DJF_NW_Africa_mean": {
+    "value": -0.02885263224218895,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "u925_diff_DJF_global_mean": {
+    "value": 0.0006898135456085897,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "u925_diff_JJA_SE_Atlantic_mean": {
+    "value": -0.04744453421954662,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "u925_diff_JJA_NW_Africa_mean": {
+    "value": -0.035977999863141825,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "u925_diff_JJA_global_mean": {
+    "value": -0.0013488652488624854,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "heating_diff_JJA_SE_Atlantic_sign": {
+    "value": "positive",
+    "source": "paper text main.html:1244-1259 (JJA: warming of the south east Atlantic, weaker cooling over NW Africa in thickness; heating dipole; decrease of 925 hPa geopotential over the SE Atlantic and increase over Africa; reduced meridional (onshore) wind); sign of the box mean from the original-code arrays"
+  },
+  "heating_diff_JJA_NW_Africa_sign": {
+    "value": "negative",
+    "source": "paper text main.html:1244-1259 (JJA: warming of the south east Atlantic, weaker cooling over NW Africa in thickness; heating dipole; decrease of 925 hPa geopotential over the SE Atlantic and increase over Africa; reduced meridional (onshore) wind); sign of the box mean from the original-code arrays"
+  },
+  "thickness_diff_JJA_SE_Atlantic_sign": {
+    "value": "positive",
+    "source": "paper text main.html:1244-1259 (JJA: warming of the south east Atlantic, weaker cooling over NW Africa in thickness; heating dipole; decrease of 925 hPa geopotential over the SE Atlantic and increase over Africa; reduced meridional (onshore) wind); sign of the box mean from the original-code arrays"
+  },
+  "thickness_diff_JJA_NW_Africa_sign": {
+    "value": "negative",
+    "source": "paper text main.html:1244-1259 (JJA: warming of the south east Atlantic, weaker cooling over NW Africa in thickness; heating dipole; decrease of 925 hPa geopotential over the SE Atlantic and increase over Africa; reduced meridional (onshore) wind); sign of the box mean from the original-code arrays"
+  },
+  "z925_diff_JJA_SE_Atlantic_sign": {
+    "value": "negative",
+    "source": "paper text main.html:1244-1259 (JJA: warming of the south east Atlantic, weaker cooling over NW Africa in thickness; heating dipole; decrease of 925 hPa geopotential over the SE Atlantic and increase over Africa; reduced meridional (onshore) wind); sign of the box mean from the original-code arrays"
+  },
+  "z925_diff_JJA_NW_Africa_sign": {
+    "value": "positive",
+    "source": "paper text main.html:1244-1259 (JJA: warming of the south east Atlantic, weaker cooling over NW Africa in thickness; heating dipole; decrease of 925 hPa geopotential over the SE Atlantic and increase over Africa; reduced meridional (onshore) wind); sign of the box mean from the original-code arrays"
+  },
+  "v925_diff_JJA_SE_Atlantic_sign": {
+    "value": "negative",
+    "source": "paper text main.html:1244-1259 (JJA: warming of the south east Atlantic, weaker cooling over NW Africa in thickness; heating dipole; decrease of 925 hPa geopotential over the SE Atlantic and increase over Africa; reduced meridional (onshore) wind); sign of the box mean from the original-code arrays"
+  },
+  "v925_diff_JJA_NW_Africa_sign": {
+    "value": "negative",
+    "source": "paper text main.html:1244-1259 (JJA: warming of the south east Atlantic, weaker cooling over NW Africa in thickness; heating dipole; decrease of 925 hPa geopotential over the SE Atlantic and increase over Africa; reduced meridional (onshore) wind); sign of the box mean from the original-code arrays"
+  },
+  "box_SE_Atlantic": {
+    "value": "30S-0N, 15W-10E",
+    "source": "box definition in figures/fig14_seasonal_mean_difference.py (not from the paper)"
+  },
+  "box_NW_Africa": {
+    "value": "15N-30N, 5W-15E",
+    "source": "box definition in figures/fig14_seasonal_mean_difference.py (not from the paper)"
+  }
+}

@@ -1,0 +1,201 @@
+{
+ "panel_titles": {
+  "value": [
+   "(a) TOA Shortwave Flux",
+   "(b) TOA Clear-sky Shortwave Flux",
+   "(c) TOA Shortwave Flux Difference",
+   "(d) TOA Clear-sky Shortwave Flux Difference"
+  ],
+  "source": "panel titles of the paper figure TOA_flux_comparison_fc_offset0_smooth30.png (viewed 7 Dec 2026)"
+ },
+ "legend_labels": {
+  "value": [
+   "EarthCARE",
+   "COMPO (22.10; 66.02; 0.79)",
+   "COMPO-CYC (8.53; 66.18; 0.77)",
+   "HYBRID (16.58; 69.49; 0.75)",
+   "HYBRID-CYC (11.54; 68.02; 0.75)",
+   "CLIM (6.49; 67.94; 0.76)"
+  ],
+  "source": "legend of panel (a) of the paper figure (viewed): bias; RMSE; correlation. Paper text main.html:984-987 quotes RMSE and correlation (second and third values)"
+ },
+ "latitude_range": {
+  "value": [
+   60,
+   30
+  ],
+  "source": "x axes of the paper figure (viewed); hybrid_paper_wildfire_case.py:696"
+ },
+ "smoothing_window": {
+  "value": 30,
+  "source": "file name of the paper figure (smooth30); hybrid_paper_wildfire_case.py:700"
+ },
+ "clear_sky_ylim": {
+  "value": [
+   50,
+   250
+  ],
+  "source": "panel (b) of the paper figure (viewed); hybrid_paper_wildfire_case.py:794"
+ },
+ "clear_sky_difference_ylim": {
+  "value": [
+   -150,
+   75
+  ],
+  "source": "panel (d) of the paper figure (viewed); hybrid_paper_wildfire_case.py:837"
+ },
+ "bias_all_sky_COMPO_W_m-2": {
+  "value": 22.104,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "rmse_all_sky_COMPO_W_m-2": {
+  "value": 66.016,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "corr_all_sky_COMPO": {
+  "value": 0.79,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "bias_clear_sky_COMPO_W_m-2": {
+  "value": -5.054,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "rmse_clear_sky_COMPO_W_m-2": {
+  "value": 48.794,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "corr_clear_sky_COMPO": {
+  "value": 0.469,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "bias_all_sky_COMPO-CYC_W_m-2": {
+  "value": 8.531,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "rmse_all_sky_COMPO-CYC_W_m-2": {
+  "value": 66.181,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "corr_all_sky_COMPO-CYC": {
+  "value": 0.77,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "bias_clear_sky_COMPO-CYC_W_m-2": {
+  "value": -28.816,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "rmse_clear_sky_COMPO-CYC_W_m-2": {
+  "value": 53.729,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "corr_clear_sky_COMPO-CYC": {
+  "value": 0.451,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "bias_all_sky_HYBRID_W_m-2": {
+  "value": 16.578,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "rmse_all_sky_HYBRID_W_m-2": {
+  "value": 69.492,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "corr_all_sky_HYBRID": {
+  "value": 0.747,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "bias_clear_sky_HYBRID_W_m-2": {
+  "value": -6.549,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "rmse_clear_sky_HYBRID_W_m-2": {
+  "value": 47.31,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "corr_clear_sky_HYBRID": {
+  "value": 0.436,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "bias_all_sky_HYBRID-CYC_W_m-2": {
+  "value": 11.541,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "rmse_all_sky_HYBRID-CYC_W_m-2": {
+  "value": 68.024,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "corr_all_sky_HYBRID-CYC": {
+  "value": 0.755,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "bias_clear_sky_HYBRID-CYC_W_m-2": {
+  "value": -20.669,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "rmse_clear_sky_HYBRID-CYC_W_m-2": {
+  "value": 50.74,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "corr_clear_sky_HYBRID-CYC": {
+  "value": 0.407,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "bias_all_sky_CLIM_W_m-2": {
+  "value": 6.493,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "rmse_all_sky_CLIM_W_m-2": {
+  "value": 67.936,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "corr_all_sky_CLIM": {
+  "value": 0.756,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "bias_clear_sky_CLIM_W_m-2": {
+  "value": -34.825,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "rmse_clear_sky_CLIM_W_m-2": {
+  "value": 60.325,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "corr_clear_sky_CLIM": {
+  "value": 0.242,
+  "decimals": 3,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (print_metrics output of plot_toa_flux_comparison, 3 decimals)"
+ },
+ "acknowledgement": {
+  "value": "Data provided by the European Space Agency (ESA).",
+  "source": "wording required by ESA"
+ }
+}

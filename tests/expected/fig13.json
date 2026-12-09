@@ -1,0 +1,189 @@
+{
+  "colorbar_min_pct": {
+    "value": -15.0,
+    "source": "wam_plots.py:613-614 (fixed +-15 %) and the colour bar of the paper figure",
+    "rtol": 1e-12
+  },
+  "colorbar_max_pct": {
+    "value": 15.0,
+    "source": "wam_plots.py:613-614 (fixed +-15 %) and the colour bar of the paper figure",
+    "rtol": 1e-12
+  },
+  "level_hPa": {
+    "value": 925.0,
+    "source": "paper caption (main.html:1200) and make_all_plots_for_paper.py:507 diff_level_hpa=925.0",
+    "rtol": 0.0001
+  },
+  "t925_DJF_T48h_global_mean_pct": {
+    "value": 0.38885817719564664,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "t925_DJF_T48h_SE_Atlantic_mean_pct": {
+    "value": 3.1407616524057573,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "t925_DJF_T48h_min_pct": {
+    "value": -17.67591541561902,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "t925_DJF_T48h_max_pct": {
+    "value": 21.996237378806384,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "t925_JJA_T48h_global_mean_pct": {
+    "value": -0.16538526576861626,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "t925_JJA_T48h_SE_Atlantic_mean_pct": {
+    "value": 1.917678135141438,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "t925_JJA_T48h_min_pct": {
+    "value": -22.663651790528334,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "t925_JJA_T48h_max_pct": {
+    "value": 21.375573387059653,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "t925_DJF_T96h_global_mean_pct": {
+    "value": 0.5734263516560024,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "t925_DJF_T96h_SE_Atlantic_mean_pct": {
+    "value": 3.823069743824742,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "t925_DJF_T96h_min_pct": {
+    "value": -19.807240304186898,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "t925_DJF_T96h_max_pct": {
+    "value": 21.32673710877569,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "t925_JJA_T96h_global_mean_pct": {
+    "value": 0.09010613178952337,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "t925_JJA_T96h_SE_Atlantic_mean_pct": {
+    "value": -0.4035634448666305,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "t925_JJA_T96h_min_pct": {
+    "value": -21.585984919083334,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "t925_JJA_T96h_max_pct": {
+    "value": 35.482446168372356,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "wind925_DJF_T48h_global_mean_pct": {
+    "value": 0.023178828516532808,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "wind925_DJF_T48h_SE_Atlantic_mean_pct": {
+    "value": -1.1943422594198814,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "wind925_DJF_T48h_min_pct": {
+    "value": -9.00956656509373,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "wind925_DJF_T48h_max_pct": {
+    "value": 12.337436317555891,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "wind925_JJA_T48h_global_mean_pct": {
+    "value": -0.09549268094358553,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "wind925_JJA_T48h_SE_Atlantic_mean_pct": {
+    "value": -2.754765489698698,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "wind925_JJA_T48h_min_pct": {
+    "value": -18.413580250078322,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "wind925_JJA_T48h_max_pct": {
+    "value": 11.0392947972299,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "wind925_DJF_T96h_global_mean_pct": {
+    "value": -0.05380097289865945,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "wind925_DJF_T96h_SE_Atlantic_mean_pct": {
+    "value": -1.1212418364251118,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "wind925_DJF_T96h_min_pct": {
+    "value": -12.43770269764551,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "wind925_DJF_T96h_max_pct": {
+    "value": 13.975522636154816,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "wind925_JJA_T96h_global_mean_pct": {
+    "value": -0.34673192039579503,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "wind925_JJA_T96h_SE_Atlantic_mean_pct": {
+    "value": -3.099522932566609,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.002
+  },
+  "wind925_JJA_T96h_min_pct": {
+    "value": -30.43664884491405,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "wind925_JJA_T96h_max_pct": {
+    "value": 19.559026152686833,
+    "source": "original code wam_plots.py:148 (plot_wam_combined_two_model_two_season_maps, called as make_all_plots_for_paper.py:507) rerun on 7 Dec 2026 on the original inputs; the plotted arrays were captured at _plot_map; same statistic computed by the figure script",
+    "rtol": 0.0001
+  },
+  "t925_JJA_T96h_SE_Atlantic_sign": {
+    "value": "negative",
+    "source": "paper text main.html:1181-1188 (JJA: RMSE over the south east Atlantic switches to a decrease from day 3, T+96h); sign of the box mean from the original-code arrays"
+  },
+  "wind925_JJA_T96h_SE_Atlantic_sign": {
+    "value": "negative",
+    "source": "paper text main.html:1181-1188 (JJA: RMSE over the south east Atlantic switches to a decrease from day 3, T+96h); sign of the box mean from the original-code arrays"
+  },
+  "box_SE_Atlantic": {
+    "value": "30S-0N, 15W-10E",
+    "source": "box definition in figures/fig13_rmse_difference.py (not from the paper)"
+  }
+}

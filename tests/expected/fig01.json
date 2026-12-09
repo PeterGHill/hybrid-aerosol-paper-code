@@ -1,0 +1,119 @@
+{
+  "title_panel_a": {
+    "value": "(a) NPP-SUOMI true-colour reflectance",
+    "source": "paper figure 1 (panel titles) and its caption in main.html (panels b-f: CLIM, HYBRID, HYBRID-CYC, COMPO, COMPO-CYC)"
+  },
+  "title_panel_b": {
+    "value": "(b) CLIM",
+    "source": "paper figure 1 (panel titles) and its caption in main.html (panels b-f: CLIM, HYBRID, HYBRID-CYC, COMPO, COMPO-CYC)"
+  },
+  "title_panel_c": {
+    "value": "(c) HYBRID",
+    "source": "paper figure 1 (panel titles) and its caption in main.html (panels b-f: CLIM, HYBRID, HYBRID-CYC, COMPO, COMPO-CYC)"
+  },
+  "title_panel_d": {
+    "value": "(d) HYBRID-CYC",
+    "source": "paper figure 1 (panel titles) and its caption in main.html (panels b-f: CLIM, HYBRID, HYBRID-CYC, COMPO, COMPO-CYC)"
+  },
+  "title_panel_e": {
+    "value": "(e) COMPO",
+    "source": "paper figure 1 (panel titles) and its caption in main.html (panels b-f: CLIM, HYBRID, HYBRID-CYC, COMPO, COMPO-CYC)"
+  },
+  "title_panel_f": {
+    "value": "(f) COMPO-CYC",
+    "source": "paper figure 1 (panel titles) and its caption in main.html (panels b-f: CLIM, HYBRID, HYBRID-CYC, COMPO, COMPO-CYC)"
+  },
+  "colourbar_label": {
+    "value": "Aerosol Optical Depth",
+    "source": "paper figure 1 (colour bar label)"
+  },
+  "valid_time": {
+    "value": "2024-03-30 12:00:00 UTC",
+    "source": "caption of Fig 1 in main.html: simulated AOD valid at 12.00 on 30 March; forecast step 12 h of the 00 UTC run (original code: step=4 of 3-hourly steps)"
+  },
+  "mean_aod550_CLIM": {
+    "value": 0.2511291332410948,
+    "decimals": 3,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "max_aod550_CLIM": {
+    "value": 0.7897356319710143,
+    "decimals": 3,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "rome_aod550_CLIM": {
+    "value": 0.11094721885609271,
+    "decimals": 3,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "rome_grid_lon": {
+    "value": 12.75,
+    "decimals": 2,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "rome_grid_lat": {
+    "value": 41.75,
+    "decimals": 2,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "mean_aod550_HYBRID": {
+    "value": 0.22994370807040743,
+    "decimals": 3,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "max_aod550_HYBRID": {
+    "value": 1.3383509227578807,
+    "decimals": 3,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "rome_aod550_HYBRID": {
+    "value": 0.407689514231818,
+    "decimals": 3,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "mean_aod550_HYBRID-CYC": {
+    "value": 0.22549411478546305,
+    "decimals": 3,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "max_aod550_HYBRID-CYC": {
+    "value": 1.4483145704664522,
+    "decimals": 3,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "rome_aod550_HYBRID-CYC": {
+    "value": 0.27360473036152233,
+    "decimals": 3,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "mean_aod550_COMPO": {
+    "value": 0.26954754926410696,
+    "decimals": 3,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "max_aod550_COMPO": {
+    "value": 1.390181675676621,
+    "decimals": 3,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "rome_aod550_COMPO": {
+    "value": 0.48831517833309324,
+    "decimals": 3,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "mean_aod550_COMPO-CYC": {
+    "value": 0.23903547671132194,
+    "decimals": 3,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "max_aod550_COMPO-CYC": {
+    "value": 1.558498011608109,
+    "decimals": 3,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  },
+  "rome_aod550_COMPO-CYC": {
+    "value": 0.28203744948979703,
+    "decimals": 3,
+    "source": "original reader (InitialIFSAerosolAnalysis.read_ifs_data_xarray, step index 4) on the full original file $PERM/IFS_out/InitialAerosolCaseStudies/rd-<expver>/2024-03-30_rd-<expver>_aod550.nc; region 20W-40E, 0-60N (the plotted extent) selected independently with xarray; grid cell nearest to Rome Tor Vergata (12.65E, 41.84N)"
+  }
+}

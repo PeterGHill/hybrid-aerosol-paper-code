@@ -1,0 +1,390 @@
+{
+  "bias_DJF_COMPO_first": {
+    "value": -0.00050704794,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the first forecast range (13.5 h), DJF, COMPO"
+  },
+  "bias_DJF_COMPO_last": {
+    "value": -0.022290856,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the last forecast range (229.5 h), DJF, COMPO"
+  },
+  "bias_DJF_COMPO-CYC_first": {
+    "value": -0.031112634,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the first forecast range (13.5 h), DJF, COMPO-CYC"
+  },
+  "bias_DJF_COMPO-CYC_last": {
+    "value": -0.033519705,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the last forecast range (229.5 h), DJF, COMPO-CYC"
+  },
+  "bias_DJF_HYBRID_first": {
+    "value": -0.01553129,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the first forecast range (13.5 h), DJF, HYBRID"
+  },
+  "bias_DJF_HYBRID_last": {
+    "value": -0.01835748,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the last forecast range (229.5 h), DJF, HYBRID"
+  },
+  "bias_DJF_HYBRID-CYC_first": {
+    "value": -0.020154828,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the first forecast range (13.5 h), DJF, HYBRID-CYC"
+  },
+  "bias_DJF_HYBRID-CYC_last": {
+    "value": -0.019386351,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the last forecast range (229.5 h), DJF, HYBRID-CYC"
+  },
+  "bias_DJF_CLIM_first": {
+    "value": -0.016764218,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the first forecast range (13.5 h), DJF, CLIM"
+  },
+  "bias_DJF_CLIM_last": {
+    "value": -0.014840328,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the last forecast range (229.5 h), DJF, CLIM"
+  },
+  "bias_JJA_COMPO_first": {
+    "value": 0.028221652,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the first forecast range (13.5 h), JJA, COMPO"
+  },
+  "bias_JJA_COMPO_last": {
+    "value": -0.0088210019,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the last forecast range (229.5 h), JJA, COMPO"
+  },
+  "bias_JJA_COMPO-CYC_first": {
+    "value": -0.010824893,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the first forecast range (13.5 h), JJA, COMPO-CYC"
+  },
+  "bias_JJA_COMPO-CYC_last": {
+    "value": -0.016654342,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the last forecast range (229.5 h), JJA, COMPO-CYC"
+  },
+  "bias_JJA_HYBRID_first": {
+    "value": 0.011139099,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the first forecast range (13.5 h), JJA, HYBRID"
+  },
+  "bias_JJA_HYBRID_last": {
+    "value": -0.0037726926,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the last forecast range (229.5 h), JJA, HYBRID"
+  },
+  "bias_JJA_HYBRID-CYC_first": {
+    "value": -0.0080635451,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the first forecast range (13.5 h), JJA, HYBRID-CYC"
+  },
+  "bias_JJA_HYBRID-CYC_last": {
+    "value": -0.0088939031,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the last forecast range (229.5 h), JJA, HYBRID-CYC"
+  },
+  "bias_JJA_CLIM_first": {
+    "value": -0.0057915202,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the first forecast range (13.5 h), JJA, CLIM"
+  },
+  "bias_JJA_CLIM_last": {
+    "value": -0.0029368502,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Bias at the last forecast range (229.5 h), JJA, CLIM"
+  },
+  "rmse_DJF_COMPO_first": {
+    "value": 0.15546479,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the first forecast range (13.5 h), DJF, COMPO"
+  },
+  "rmse_DJF_COMPO_last": {
+    "value": 0.19080494,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the last forecast range (229.5 h), DJF, COMPO"
+  },
+  "rmse_DJF_COMPO-CYC_first": {
+    "value": 0.16938433,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the first forecast range (13.5 h), DJF, COMPO-CYC"
+  },
+  "rmse_DJF_COMPO-CYC_last": {
+    "value": 0.19207866,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the last forecast range (229.5 h), DJF, COMPO-CYC"
+  },
+  "rmse_DJF_HYBRID_first": {
+    "value": 0.17023218,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the first forecast range (13.5 h), DJF, HYBRID"
+  },
+  "rmse_DJF_HYBRID_last": {
+    "value": 0.18733058,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the last forecast range (229.5 h), DJF, HYBRID"
+  },
+  "rmse_DJF_HYBRID-CYC_first": {
+    "value": 0.17384037,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the first forecast range (13.5 h), DJF, HYBRID-CYC"
+  },
+  "rmse_DJF_HYBRID-CYC_last": {
+    "value": 0.18682504,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the last forecast range (229.5 h), DJF, HYBRID-CYC"
+  },
+  "rmse_DJF_CLIM_first": {
+    "value": 0.1813344,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the first forecast range (13.5 h), DJF, CLIM"
+  },
+  "rmse_DJF_CLIM_last": {
+    "value": 0.18701765,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the last forecast range (229.5 h), DJF, CLIM"
+  },
+  "rmse_JJA_COMPO_first": {
+    "value": 0.15195751,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the first forecast range (13.5 h), JJA, COMPO"
+  },
+  "rmse_JJA_COMPO_last": {
+    "value": 0.23755071,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the last forecast range (229.5 h), JJA, COMPO"
+  },
+  "rmse_JJA_COMPO-CYC_first": {
+    "value": 0.1715594,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the first forecast range (13.5 h), JJA, COMPO-CYC"
+  },
+  "rmse_JJA_COMPO-CYC_last": {
+    "value": 0.24199654,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the last forecast range (229.5 h), JJA, COMPO-CYC"
+  },
+  "rmse_JJA_HYBRID_first": {
+    "value": 0.1702627,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the first forecast range (13.5 h), JJA, HYBRID"
+  },
+  "rmse_JJA_HYBRID_last": {
+    "value": 0.2362945,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the last forecast range (229.5 h), JJA, HYBRID"
+  },
+  "rmse_JJA_HYBRID-CYC_first": {
+    "value": 0.18681907,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the first forecast range (13.5 h), JJA, HYBRID-CYC"
+  },
+  "rmse_JJA_HYBRID-CYC_last": {
+    "value": 0.23813542,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the last forecast range (229.5 h), JJA, HYBRID-CYC"
+  },
+  "rmse_JJA_CLIM_first": {
+    "value": 0.22015825,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the first forecast range (13.5 h), JJA, CLIM"
+  },
+  "rmse_JJA_CLIM_last": {
+    "value": 0.25626317,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); RMSE at the last forecast range (229.5 h), JJA, CLIM"
+  },
+  "correlation_DJF_COMPO_first": {
+    "value": 0.5677645,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the first forecast range (13.5 h), DJF, COMPO"
+  },
+  "correlation_DJF_COMPO_last": {
+    "value": 0.26159952,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the last forecast range (229.5 h), DJF, COMPO"
+  },
+  "correlation_DJF_COMPO-CYC_first": {
+    "value": 0.54255831,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the first forecast range (13.5 h), DJF, COMPO-CYC"
+  },
+  "correlation_DJF_COMPO-CYC_last": {
+    "value": 0.25697195,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the last forecast range (229.5 h), DJF, COMPO-CYC"
+  },
+  "correlation_DJF_HYBRID_first": {
+    "value": 0.43926516,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the first forecast range (13.5 h), DJF, HYBRID"
+  },
+  "correlation_DJF_HYBRID_last": {
+    "value": 0.18304775,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the last forecast range (229.5 h), DJF, HYBRID"
+  },
+  "correlation_DJF_HYBRID-CYC_first": {
+    "value": 0.40711982,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the first forecast range (13.5 h), DJF, HYBRID-CYC"
+  },
+  "correlation_DJF_HYBRID-CYC_last": {
+    "value": 0.1757724,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the last forecast range (229.5 h), DJF, HYBRID-CYC"
+  },
+  "correlation_DJF_CLIM_first": {
+    "value": 0.22451686,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the first forecast range (13.5 h), DJF, CLIM"
+  },
+  "correlation_DJF_CLIM_last": {
+    "value": 0.11097273,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the last forecast range (229.5 h), DJF, CLIM"
+  },
+  "correlation_JJA_COMPO_first": {
+    "value": 0.7221715,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the first forecast range (13.5 h), JJA, COMPO"
+  },
+  "correlation_JJA_COMPO_last": {
+    "value": 0.32148327,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the last forecast range (229.5 h), JJA, COMPO"
+  },
+  "correlation_JJA_COMPO-CYC_first": {
+    "value": 0.64694757,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the first forecast range (13.5 h), JJA, COMPO-CYC"
+  },
+  "correlation_JJA_COMPO-CYC_last": {
+    "value": 0.30295311,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the last forecast range (229.5 h), JJA, COMPO-CYC"
+  },
+  "correlation_JJA_HYBRID_first": {
+    "value": 0.62504229,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the first forecast range (13.5 h), JJA, HYBRID"
+  },
+  "correlation_JJA_HYBRID_last": {
+    "value": 0.28727838,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the last forecast range (229.5 h), JJA, HYBRID"
+  },
+  "correlation_JJA_HYBRID-CYC_first": {
+    "value": 0.5508602,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the first forecast range (13.5 h), JJA, HYBRID-CYC"
+  },
+  "correlation_JJA_HYBRID-CYC_last": {
+    "value": 0.27045407,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the last forecast range (229.5 h), JJA, HYBRID-CYC"
+  },
+  "correlation_JJA_CLIM_first": {
+    "value": 0.18818773,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the first forecast range (13.5 h), JJA, CLIM"
+  },
+  "correlation_JJA_CLIM_last": {
+    "value": 0.14916204,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); Correlation at the last forecast range (229.5 h), JJA, CLIM"
+  },
+  "ylim_bias_min": {
+    "value": -0.035170337853,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); lower y limit of the bias row, read from the rendered figure axes"
+  },
+  "ylim_bias_max": {
+    "value": 0.0304654517,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); upper y limit of the bias row, read from the rendered figure axes"
+  },
+  "ylim_rmse_min": {
+    "value": 0.146742227,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); lower y limit of the rmse row, read from the rendered figure axes"
+  },
+  "ylim_rmse_max": {
+    "value": 0.261478453,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); upper y limit of the rmse row, read from the rendered figure axes"
+  },
+  "ylim_correlation_min": {
+    "value": 0.08813314150000001,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); lower y limit of the correlation row, read from the rendered figure axes"
+  },
+  "ylim_correlation_max": {
+    "value": 0.7511448709999999,
+    "rtol": 1e-09,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); upper y limit of the correlation row, read from the rendered figure axes"
+  },
+  "n_sites_DJF": {
+    "value": 377,
+    "source": "ver0d header line \"#nsites_actual\" of the DJF stats files (original inputs)"
+  },
+  "first_forecast_range_DJF_hours": {
+    "value": 13.5,
+    "rtol": 1e-12,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); first forecast range"
+  },
+  "text_DJF_HYBRID_rmse_reduction_pct_first_range": {
+    "value": 6.122511779342472,
+    "rtol": 1e-06,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); derived: 100*(RMSE_CLIM-RMSE_x)/RMSE_CLIM at the first forecast range"
+  },
+  "text_DJF_HYBRID_correlation_ratio_to_CLIM_first_range": {
+    "value": 2.0,
+    "rtol": 0.05,
+    "source": "paper text main.html (Aerosol Statistics): \"a doubling of the correlation coefficient\" (DJF HYBRID; original-code value 1.96; JJA gives 3.3)"
+  },
+  "text_DJF_HYBRID-CYC_rmse_reduction_pct_first_range": {
+    "value": 4.132712822277523,
+    "rtol": 1e-06,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); derived: 100*(RMSE_CLIM-RMSE_x)/RMSE_CLIM at the first forecast range"
+  },
+  "text_DJF_HYBRID-CYC_correlation_ratio_to_CLIM_first_range": {
+    "value": 1.813315133660786,
+    "rtol": 1e-06,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); derived: correlation_x / correlation_CLIM at the first forecast range"
+  },
+  "n_sites_JJA": {
+    "value": 439,
+    "source": "ver0d header line \"#nsites_actual\" of the JJA stats files (original inputs)"
+  },
+  "first_forecast_range_JJA_hours": {
+    "value": 13.5,
+    "rtol": 1e-12,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); first forecast range"
+  },
+  "text_JJA_HYBRID_rmse_reduction_pct_first_range": {
+    "value": 22.0,
+    "rtol": 0.05,
+    "source": "paper text main.html (Aerosol Statistics): \"reduction in JJA RMSE of approximately 22% for the first forecast day\" (HYBRID; original-code value 22.66, HYBRID-CYC gives 15.1)"
+  },
+  "text_JJA_HYBRID_correlation_ratio_to_CLIM_first_range": {
+    "value": 3.32137642555123,
+    "rtol": 1e-06,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); derived: correlation_x / correlation_CLIM at the first forecast range"
+  },
+  "text_JJA_HYBRID-CYC_rmse_reduction_pct_first_range": {
+    "value": 15.143279890714973,
+    "rtol": 1e-06,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); derived: 100*(RMSE_CLIM-RMSE_x)/RMSE_CLIM at the first forecast range"
+  },
+  "text_JJA_HYBRID-CYC_correlation_ratio_to_CLIM_first_range": {
+    "value": 2.927184466277371,
+    "rtol": 1e-06,
+    "source": "original code make_ver0d_fc_range_plots.plot_stats_vs_fcrange / read_fcr_stats_file (called as make_all_plots_for_paper.py:538) rerun on 7 Dec 2026 on the original stats files ($PERM/ver0D/data/mode_aod/results/exptsets, PNG redirected to a temp folder); derived: correlation_x / correlation_CLIM at the first forecast range"
+  }
+}

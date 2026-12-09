@@ -1,0 +1,66 @@
+{
+  "title": {
+    "value": "COMPO vs EarthCARE AOD\nFrame 01242D; 16-08-2024; 19:03 - 19:15",
+    "source": "panel title of the final paper figure EarthCARE_CAMS_map.png (viewed 7 Dec 2026, 193,773 B, md5 0cd308c5...); cross_section_plot titles the map with the model name (plot_earthcare_cams_frame.py:483, model='COMPO'); EarthCARE time span 19:03:31-19:15:18 UTC from the original code"
+  },
+  "colourbar_label": {
+    "value": "Optical Depth at 355nm",
+    "source": "colour bar label of the paper figure (viewed)"
+  },
+  "colourbar_max": {
+    "value": 5.0, "decimals": 6,
+    "source": "colour bar of the paper figure runs from 0 to 5; original code plot_earthcare_cams_frame.py:1351 (vmax = ceil(min(5, max AOD)))"
+  },
+  "model_experiment": {
+    "value": "COMPO",
+    "source": "make_all_plots_for_paper.py:37 (fire_exp_dict COMPO) and D:497 (model_list=['COMPO', ...]); paper title and caption"
+  },
+  "model_expver": {
+    "value": "j20z",
+    "source": "make_all_plots_for_paper.py:37 (COMPO = rd-j20z)"
+  },
+  "model_initialization_time": {
+    "value": "2024-08-16T00:00Z",
+    "source": "paper caption (main.html:820-821): 'COMPO simulation ... initialised at 00 UTC on 16 August 2024'; MARS request of the offset-0 map file (aer_earthcare_..._fcoffset0_rd_j20z_20240816_18.0_sfc_aod_map.mars: date=2024-08-16, time=00:00:00); plot_earthcare_cams_frame.py:483 now passes fc_offset"
+  },
+  "model_valid_time": {
+    "value": "2024-08-16T18:00Z",
+    "source": "paper caption: 'COMPO simulation at 18 UTC on the same day'; MARS request of the map file (date 2024-08-16, step 18)"
+  },
+  "model_forecast_step_hours": {
+    "value": 18.0, "decimals": 6,
+    "source": "MARS request of the map file (aer_earthcare_..._fcoffset0_..._18.0_sfc_aod_map.mars)"
+  },
+  "model_forecast_offset_hours": {
+    "value": 0.0, "decimals": 6,
+    "source": "map file name (fcoffset0); caption: initialised on the same day"
+  },
+  "model_aod355_max": {
+    "value": 6.5037, "decimals": 3,
+    "source": "original code on the original inputs, offset-0 map (region as in plot_earthcare_cams_frame.py:1342-1347; 7 Dec 2026); the paper colour scale is capped at 5 ('AOD as large as 5', main.html:800)"
+  },
+  "earthcare_profiles": {
+    "value": 4947,
+    "source": "original code cross_section_plot route (read_ext_atl_ebd + trim_lat_earthcare) on the ESA files ECA_EXBA_ATL_EBD_2A_20240816T190326Z_20250721T104840Z_01242D, ECA_EXBA_AC__TC__2B_20240816T190326Z_20250723T080930Z_01242D"
+  },
+  "earthcare_aod_max": {
+    "value": 2.3929, "decimals": 3,
+    "source": "original code cross_section_plot route (qual_thresh=1) on the original inputs, 7 Dec 2026: max of SmoothedOpticalDepth"
+  },
+  "earthcare_aod_fill_max": {
+    "value": 4.3052, "decimals": 3,
+    "source": "original code cross_section_plot route (qual_thresh=1) on the original inputs: max of SmoothedOpticalDepth_fill"
+  },
+  "earthcare_aod_fill_mean": {
+    "value": 1.2202, "decimals": 3,
+    "source": "original code cross_section_plot route (qual_thresh=1) on the original inputs: mean of SmoothedOpticalDepth_fill (1.2069 with the compare_frame route, quality status 0)"
+  },
+  "earthcare_aod_fill_points": {
+    "value": 3999,
+    "source": "original code cross_section_plot route (qual_thresh=1) on the original inputs: number of boxes drawn along the track (3710 with quality status 0)"
+  },
+  "acknowledgement": {
+    "value": "Data provided by the European Space Agency (ESA).",
+    "source": "wording required by ESA"
+  }
+}

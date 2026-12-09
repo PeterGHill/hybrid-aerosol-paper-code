@@ -1,0 +1,716 @@
+{
+ "panel_titles": {
+  "value": [
+   "(a) 36.3-38.3 N; T+18h",
+   "(b) 44.0-46.0 N; T+18h",
+   "(c) 49.0-51.0 N; T+18h"
+  ],
+  "source": "panel titles of the paper figure AOD_vs_species_fc_offset0.png (viewed 7 Dec 2026)"
+ },
+ "ylabel": {
+  "value": "Aerosol Optical Depth at 550 nm",
+  "source": "y label of the paper figure (viewed); NOTE the caption (main.html:949) says 355 nm; hybrid_paper_wildfire_case.py:564 and the fields (*aod550) are 550 nm"
+ },
+ "xlabel": {
+  "value": "Experiment",
+  "source": "x label of the paper figure (viewed)"
+ },
+ "legend_labels": {
+  "value": [
+   "Sea-salt",
+   "Dust",
+   "Organic Matter",
+   "Black carbon",
+   "Sulphate",
+   "Nitrate",
+   "Ammonium",
+   "SOA"
+  ],
+  "source": "legend of the paper figure (viewed); hybrid_paper_wildfire_case.py:476-485"
+ },
+ "experiments": {
+  "value": [
+   "COMPO",
+   "COMPO-CYC",
+   "HYBRID",
+   "HYBRID-CYC",
+   "CLIM"
+  ],
+  "source": "x ticks of the paper figure (viewed)"
+ },
+ "aod550_COMPO_36.3-38.3N_Sea-salt": {
+  "value": 0.017412598795949592,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_36.3-38.3N_Dust": {
+  "value": 0.008641097639097806,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_36.3-38.3N_Organic Matter": {
+  "value": 0.3370369711053481,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_36.3-38.3N_Black carbon": {
+  "value": 0.04509915589192592,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_36.3-38.3N_Sulphate": {
+  "value": 0.12420520066804842,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_36.3-38.3N_Nitrate": {
+  "value": 0.0031533682186993847,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_36.3-38.3N_Ammonium": {
+  "value": 0.01973388670439567,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_36.3-38.3N_SOA": {
+  "value": 0.04047108002417131,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_36.3-38.3N_total": {
+  "value": 0.5957533590476363,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: sum of the eight species means"
+ },
+ "aod550_COMPO_44.0-46.0N_Sea-salt": {
+  "value": 0.0203129985799256,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_44.0-46.0N_Dust": {
+  "value": 0.01015794763264999,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_44.0-46.0N_Organic Matter": {
+  "value": 0.8245634896570144,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_44.0-46.0N_Black carbon": {
+  "value": 0.0659327683927806,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_44.0-46.0N_Sulphate": {
+  "value": 0.297929699154205,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_44.0-46.0N_Nitrate": {
+  "value": 0.00838805749357495,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_44.0-46.0N_Ammonium": {
+  "value": 0.05294286167104495,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_44.0-46.0N_SOA": {
+  "value": 0.17953433232492508,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_44.0-46.0N_total": {
+  "value": 1.4597621549061206,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: sum of the eight species means"
+ },
+ "aod550_COMPO_49.0-51.0N_Sea-salt": {
+  "value": 0.02215991789813746,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_49.0-51.0N_Dust": {
+  "value": 0.01539738187143071,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_49.0-51.0N_Organic Matter": {
+  "value": 2.0790135676210575,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison); text main.html:942-946 says organic matter AOD is notably smaller in HYBRID than in COMPO, but HYBRID is about equal in the figure"
+ },
+ "aod550_COMPO_49.0-51.0N_Black carbon": {
+  "value": 0.15643624568527395,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_49.0-51.0N_Sulphate": {
+  "value": 0.4767548830671744,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_49.0-51.0N_Nitrate": {
+  "value": 0.0048091966161419725,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_49.0-51.0N_Ammonium": {
+  "value": 0.06541290085085413,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_49.0-51.0N_SOA": {
+  "value": 0.38555667346174066,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO_49.0-51.0N_total": {
+  "value": 3.205540767071811,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: sum of the eight species means"
+ },
+ "aod550_COMPO-CYC_36.3-38.3N_Sea-salt": {
+  "value": 0.009483189157577693,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_36.3-38.3N_Dust": {
+  "value": 0.0013347286512058467,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_36.3-38.3N_Organic Matter": {
+  "value": 0.0513195135553769,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_36.3-38.3N_Black carbon": {
+  "value": 0.005779772268505682,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_36.3-38.3N_Sulphate": {
+  "value": 0.026053762405153807,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_36.3-38.3N_Nitrate": {
+  "value": 0.0032703690818263165,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_36.3-38.3N_Ammonium": {
+  "value": 0.005104803448167006,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_36.3-38.3N_SOA": {
+  "value": 0.01901465999987831,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_36.3-38.3N_total": {
+  "value": 0.12136079856769155,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: sum of the eight species means"
+ },
+ "aod550_COMPO-CYC_44.0-46.0N_Sea-salt": {
+  "value": 0.0032015353149934312,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_44.0-46.0N_Dust": {
+  "value": 0.0014942503969087243,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_44.0-46.0N_Organic Matter": {
+  "value": 0.1387135495333911,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_44.0-46.0N_Black carbon": {
+  "value": 0.011830538962053381,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_44.0-46.0N_Sulphate": {
+  "value": 0.0577254402685111,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_44.0-46.0N_Nitrate": {
+  "value": 0.008108500029772656,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_44.0-46.0N_Ammonium": {
+  "value": 0.012785522628694637,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_44.0-46.0N_SOA": {
+  "value": 0.05505062656723746,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_44.0-46.0N_total": {
+  "value": 0.28890996370156247,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: sum of the eight species means"
+ },
+ "aod550_COMPO-CYC_49.0-51.0N_Sea-salt": {
+  "value": 0.0023448897345753556,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_49.0-51.0N_Dust": {
+  "value": 0.0019831818422641266,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_49.0-51.0N_Organic Matter": {
+  "value": 0.7451513913544742,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_49.0-51.0N_Black carbon": {
+  "value": 0.057257668403061956,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_49.0-51.0N_Sulphate": {
+  "value": 0.08602219484746457,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_49.0-51.0N_Nitrate": {
+  "value": 0.025307178327983074,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_49.0-51.0N_Ammonium": {
+  "value": 0.012411475655707447,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_49.0-51.0N_SOA": {
+  "value": 0.2005336956544356,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_COMPO-CYC_49.0-51.0N_total": {
+  "value": 1.1310116758199662,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: sum of the eight species means"
+ },
+ "aod550_HYBRID_36.3-38.3N_Sea-salt": {
+  "value": 0.022937486426682648,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_36.3-38.3N_Dust": {
+  "value": 0.008613694333172309,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_36.3-38.3N_Organic Matter": {
+  "value": 0.3353971446599435,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_36.3-38.3N_Black carbon": {
+  "value": 0.044943575738766874,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_36.3-38.3N_Sulphate": {
+  "value": 0.04171265977853482,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_36.3-38.3N_Nitrate": {
+  "value": 0.003672074933467997,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_36.3-38.3N_Ammonium": {
+  "value": 0.00797325606594597,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_36.3-38.3N_SOA": {
+  "value": 0.022536995718170198,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_36.3-38.3N_total": {
+  "value": 0.48778688765468436,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: sum of the eight species means"
+ },
+ "aod550_HYBRID_44.0-46.0N_Sea-salt": {
+  "value": 0.0029079825325005744,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_44.0-46.0N_Dust": {
+  "value": 0.010094870889737997,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_44.0-46.0N_Organic Matter": {
+  "value": 0.8157234161956125,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_44.0-46.0N_Black carbon": {
+  "value": 0.06530446797337162,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_44.0-46.0N_Sulphate": {
+  "value": 0.050322809601075026,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_44.0-46.0N_Nitrate": {
+  "value": 0.006733169800444553,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_44.0-46.0N_Ammonium": {
+  "value": 0.011907186163546832,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_44.0-46.0N_SOA": {
+  "value": 0.042074808536190965,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_44.0-46.0N_total": {
+  "value": 1.0050687116924801,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: sum of the eight species means"
+ },
+ "aod550_HYBRID_49.0-51.0N_Sea-salt": {
+  "value": 0.000891598901944235,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_49.0-51.0N_Dust": {
+  "value": 0.015200674838640474,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_49.0-51.0N_Organic Matter": {
+  "value": 2.078126861290498,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_49.0-51.0N_Black carbon": {
+  "value": 0.1561503562737595,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_49.0-51.0N_Sulphate": {
+  "value": 0.025463145751167426,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_49.0-51.0N_Nitrate": {
+  "value": 0.004385796928016299,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_49.0-51.0N_Ammonium": {
+  "value": 0.006280960767021911,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_49.0-51.0N_SOA": {
+  "value": 0.02401624959470196,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID_49.0-51.0N_total": {
+  "value": 2.31051564434575,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: sum of the eight species means"
+ },
+ "aod550_HYBRID-CYC_36.3-38.3N_Sea-salt": {
+  "value": 0.023175951375395333,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_36.3-38.3N_Dust": {
+  "value": 0.0013576377735370685,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_36.3-38.3N_Organic Matter": {
+  "value": 0.04994946641317748,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_36.3-38.3N_Black carbon": {
+  "value": 0.0055906706972372365,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_36.3-38.3N_Sulphate": {
+  "value": 0.0420124120326764,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_36.3-38.3N_Nitrate": {
+  "value": 0.0036882959026416097,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_36.3-38.3N_Ammonium": {
+  "value": 0.008034446609949846,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_36.3-38.3N_SOA": {
+  "value": 0.022631402734086054,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_36.3-38.3N_total": {
+  "value": 0.15644028353870104,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: sum of the eight species means"
+ },
+ "aod550_HYBRID-CYC_44.0-46.0N_Sea-salt": {
+  "value": 0.002814045139762773,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_44.0-46.0N_Dust": {
+  "value": 0.0014702849330372053,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_44.0-46.0N_Organic Matter": {
+  "value": 0.13303119719844975,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_44.0-46.0N_Black carbon": {
+  "value": 0.011467148009772714,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_44.0-46.0N_Sulphate": {
+  "value": 0.0509929217262083,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_44.0-46.0N_Nitrate": {
+  "value": 0.00670078425502328,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_44.0-46.0N_Ammonium": {
+  "value": 0.01202345211654221,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_44.0-46.0N_SOA": {
+  "value": 0.042261168292668315,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_44.0-46.0N_total": {
+  "value": 0.26076100167146454,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: sum of the eight species means"
+ },
+ "aod550_HYBRID-CYC_49.0-51.0N_Sea-salt": {
+  "value": 0.0008617143821373413,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_49.0-51.0N_Dust": {
+  "value": 0.0019711173578715797,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_49.0-51.0N_Organic Matter": {
+  "value": 0.7560481290925632,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_49.0-51.0N_Black carbon": {
+  "value": 0.057864819619465956,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_49.0-51.0N_Sulphate": {
+  "value": 0.025184868623248556,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_49.0-51.0N_Nitrate": {
+  "value": 0.0042543622972020375,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_49.0-51.0N_Ammonium": {
+  "value": 0.006164473242295737,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_49.0-51.0N_SOA": {
+  "value": 0.02365641592239792,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_HYBRID-CYC_49.0-51.0N_total": {
+  "value": 0.8760059005371824,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: sum of the eight species means"
+ },
+ "aod550_CLIM_36.3-38.3N_Sea-salt": {
+  "value": 0.02339187723268336,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_36.3-38.3N_Dust": {
+  "value": 0.005810697689020169,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_36.3-38.3N_Organic Matter": {
+  "value": 0.018685606180117765,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_36.3-38.3N_Black carbon": {
+  "value": 0.0022336241400399068,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_36.3-38.3N_Sulphate": {
+  "value": 0.04221827135241907,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_36.3-38.3N_Nitrate": {
+  "value": 0.003704677455537363,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_36.3-38.3N_Ammonium": {
+  "value": 0.008077987597896418,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_36.3-38.3N_SOA": {
+  "value": 0.022799380730256575,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_36.3-38.3N_total": {
+  "value": 0.12692212237797063,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: sum of the eight species means"
+ },
+ "aod550_CLIM_44.0-46.0N_Sea-salt": {
+  "value": 0.002833050186639507,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_44.0-46.0N_Dust": {
+  "value": 0.0015339083941951054,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_44.0-46.0N_Organic Matter": {
+  "value": 0.034522436593221205,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_44.0-46.0N_Black carbon": {
+  "value": 0.0025273887557509147,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_44.0-46.0N_Sulphate": {
+  "value": 0.05224005493535299,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_44.0-46.0N_Nitrate": {
+  "value": 0.006849482678914587,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_44.0-46.0N_Ammonium": {
+  "value": 0.012349307320195518,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_44.0-46.0N_SOA": {
+  "value": 0.0426946302969434,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_44.0-46.0N_total": {
+  "value": 0.15555025916121323,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: sum of the eight species means"
+ },
+ "aod550_CLIM_49.0-51.0N_Sea-salt": {
+  "value": 0.0008566463368796658,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_49.0-51.0N_Dust": {
+  "value": 0.0008643541641173546,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_49.0-51.0N_Organic Matter": {
+  "value": 0.03439115592363206,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_49.0-51.0N_Black carbon": {
+  "value": 0.0018898318336472255,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_49.0-51.0N_Sulphate": {
+  "value": 0.02562495166097175,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_49.0-51.0N_Nitrate": {
+  "value": 0.0043240388008681215,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_49.0-51.0N_Ammonium": {
+  "value": 0.006275127861987461,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_49.0-51.0N_SOA": {
+  "value": 0.023710807141932574,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run (return value of speciation_aod_comparison)"
+ },
+ "aod550_CLIM_49.0-51.0N_total": {
+  "value": 0.0979369137240362,
+  "decimals": 5,
+  "source": "original code (hybrid_paper_wildfire_case.py) on the original inputs, run 7 Dec 2026 with the module python3/3.13.13-01; the paper PNG is byte-identical to that run: sum of the eight species means"
+ }
+}

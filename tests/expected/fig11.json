@@ -1,0 +1,131 @@
+{
+  "title_DJF_CLIM": {
+    "value": "(a) CLIM (reference)\n(mean: 0.1300)",
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); panel title text"
+  },
+  "mean_DJF_CLIM": {
+    "value": 0.12995282909036884,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); global cos(lat)-weighted mean in the panel title (paper figure: 0.1300)"
+  },
+  "min_DJF_CLIM": {
+    "value": 0.0011670569588418409,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); minimum of the plotted field"
+  },
+  "max_DJF_CLIM": {
+    "value": 0.9649552444010109,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); maximum of the plotted field"
+  },
+  "title_JJA_CLIM": {
+    "value": "(b) CLIM (reference)\n(mean: 0.1669)",
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); panel title text"
+  },
+  "mean_JJA_CLIM": {
+    "value": 0.1668744259235157,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); global cos(lat)-weighted mean in the panel title (paper figure: 0.1669)"
+  },
+  "min_JJA_CLIM": {
+    "value": 0.00044329628639900134,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); minimum of the plotted field"
+  },
+  "max_JJA_CLIM": {
+    "value": 1.2753537299853073,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); maximum of the plotted field"
+  },
+  "title_DJF_HYBRID_minus_CLIM": {
+    "value": "(c) HYBRID - CLIM\n(mean: +0.0016)",
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); panel title text"
+  },
+  "mean_DJF_HYBRID_minus_CLIM": {
+    "value": 0.0015928441711052226,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); global cos(lat)-weighted mean in the panel title (paper figure: +0.0016)"
+  },
+  "min_DJF_HYBRID_minus_CLIM": {
+    "value": -0.31496468822736085,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); minimum of the plotted field"
+  },
+  "max_DJF_HYBRID_minus_CLIM": {
+    "value": 0.17260365619672402,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); maximum of the plotted field"
+  },
+  "title_JJA_HYBRID_minus_CLIM": {
+    "value": "(d) HYBRID - CLIM\n(mean: +0.0085)",
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); panel title text"
+  },
+  "mean_JJA_HYBRID_minus_CLIM": {
+    "value": 0.008452791895802477,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); global cos(lat)-weighted mean in the panel title (paper figure: +0.0085)"
+  },
+  "min_JJA_HYBRID_minus_CLIM": {
+    "value": -0.34056041688189964,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); minimum of the plotted field"
+  },
+  "max_JJA_HYBRID_minus_CLIM": {
+    "value": 0.5676959431005519,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); maximum of the plotted field"
+  },
+  "title_DJF_COMPO_minus_CLIM": {
+    "value": "(e) COMPO - CLIM\n(mean: +0.0043)",
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); panel title text"
+  },
+  "mean_DJF_COMPO_minus_CLIM": {
+    "value": 0.004331354728203516,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); global cos(lat)-weighted mean in the panel title (paper figure: +0.0043)"
+  },
+  "min_DJF_COMPO_minus_CLIM": {
+    "value": -0.4243281601979352,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); minimum of the plotted field"
+  },
+  "max_DJF_COMPO_minus_CLIM": {
+    "value": 0.23490956393732787,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); maximum of the plotted field"
+  },
+  "title_JJA_COMPO_minus_CLIM": {
+    "value": "(f) COMPO - CLIM\n(mean: +0.0012)",
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); panel title text"
+  },
+  "mean_JJA_COMPO_minus_CLIM": {
+    "value": 0.0011914788504605734,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); global cos(lat)-weighted mean in the panel title (paper figure: +0.0012)"
+  },
+  "min_JJA_COMPO_minus_CLIM": {
+    "value": -0.393013751906208,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); minimum of the plotted field"
+  },
+  "max_JJA_COMPO_minus_CLIM": {
+    "value": 0.669734473134999,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); maximum of the plotted field"
+  },
+  "abs_colorbar_min": {
+    "value": 0.000761666525203695,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); lower limit of the top colour bar (1st percentile of the six mean fields)"
+  },
+  "abs_colorbar_max": {
+    "value": 0.5787128671389112,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); upper limit of the top colour bar (99th percentile)"
+  },
+  "diff_colorbar_limit": {
+    "value": 0.15707747097021155,
+    "rtol": 1e-06,
+    "source": "original code eval_model_aer_rad_clim.plot_two_season_model_aod_comparison (called as make_all_plots_for_paper.py:548-559) rerun on 7 Dec 2026 on the original inputs ($PERM/IFS_out/TOA_radiation, PNG redirected to a temp folder); limit of the difference colour bar (99th percentile of absolute differences; paper colour bar +-0.15 ticks)"
+  }
+}

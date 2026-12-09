@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file and the associated paper."
+title: "Code for: A hybrid prognostic and climatological aerosol method for representing aerosol radiative effects in weather forecasts"
+type: software
+version: 0.1.0
+# TODO: set the release date when the version is archived on Zenodo.
+# date-released: "2026-01-01"
+authors:
+  - family-names: Hill
+    given-names: Peter G.
+    affiliation: "European Centre for Medium-Range Weather Forecasts (ECMWF)"
+  - family-names: Hogan
+    given-names: Robin J.
+    affiliation: "European Centre for Medium-Range Weather Forecasts (ECMWF)"
+  - family-names: Checa-Garcia
+    given-names: Ramiro
+    affiliation: "Royal Netherlands Meteorological Institute (KNMI)"
+license: Apache-2.0
+repository-code: "https://github.com/PeterGHill/hybrid-aerosol-paper-code"
+# TODO: Zenodo DOI of this code archive.
+# doi: "10.5281/zenodo.TODO"
+keywords:
+  - aerosol
+  - numerical weather prediction
+  - radiation
+  - IFS
+  - CAMS
+references:
+  - type: data
+    title: "Processed data for: A hybrid prognostic and climatological aerosol method for representing aerosol radiative effects in weather forecasts"
+    authors:
+      - family-names: Hill
+        given-names: Peter G.
+        affiliation: "European Centre for Medium-Range Weather Forecasts (ECMWF)"
+      - family-names: Hogan
+        given-names: Robin J.
+        affiliation: "European Centre for Medium-Range Weather Forecasts (ECMWF)"
+      - family-names: Checa-Garcia
+        given-names: Ramiro
+        affiliation: "Royal Netherlands Meteorological Institute (KNMI)"
+    doi: "10.5281/zenodo.24946564"
+    license: CC-BY-4.0
+  # TODO: the paper itself (JAMES), once published.
+  # - type: article
+  #   title: "A hybrid prognostic and climatological aerosol method for representing aerosol radiative effects in weather forecasts"
+  #   journal: "Journal of Advances in Modeling Earth Systems"
+  #   doi: "10.1029/TODO"
