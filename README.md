@@ -207,7 +207,7 @@ https://doi.org/10.21957/d13af18259.
 ## Licence
 
 Code: Apache License 2.0, see `LICENSE`. (C) Copyright 2026- ECMWF.
-The processed data on Zenodo are released under CC-BY-4.0. <!-- licences are placeholders until ECMWF confirms -->
+The processed data on Zenodo are released under CC-BY-4.0.
 
 ## Acknowledgements
 
