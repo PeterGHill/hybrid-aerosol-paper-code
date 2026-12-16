@@ -2,9 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata from this file and the associated paper."
 title: "Code for: A hybrid prognostic and climatological aerosol method for representing aerosol radiative effects in weather forecasts"
 type: software
-version: 0.1.0
-# TODO: set the release date when the version is archived on Zenodo.
-# date-released: "2026-01-01"
+version: 1.0.0
+date-released: "2026-12-16"
 authors:
   - family-names: Hill
     given-names: Peter G.
@@ -17,8 +16,7 @@ authors:
     affiliation: "Royal Netherlands Meteorological Institute (KNMI)"
 license: Apache-2.0
 repository-code: "https://github.com/PeterGHill/hybrid-aerosol-paper-code"
-# TODO: Zenodo DOI of this code archive.
-# doi: "10.5281/zenodo.TODO"
+doi: "10.5281/zenodo.25297343"
 keywords:
   - aerosol
   - numerical weather prediction

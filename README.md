@@ -7,7 +7,8 @@ Code to reproduce the figures of
 > Modeling Earth Systems (AGU), by Peter G. Hill, Robin J. Hogan and
 > Ramiro Checa-Garcia. <!-- TODO: DOI of the paper -->
 
-Archived release: <!-- TODO: Zenodo DOI of this code, e.g. https://doi.org/10.5281/zenodo.XXXXXXX -->  
+Archived release (v1.0.0): https://doi.org/10.5281/zenodo.25297343
+(all versions: https://doi.org/10.5281/zenodo.25297341)  
 Processed figure data: https://doi.org/10.5281/zenodo.24946564
 
 The repository contains the code that draws the 14 figures of the paper from
